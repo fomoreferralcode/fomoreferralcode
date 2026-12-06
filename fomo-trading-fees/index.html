@@ -10,9 +10,9 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#09090b">
   <link rel="canonical" href="https://fomoreferralcode.github.io/fomoreferralcode/fomo-trading-fees/">
-  <meta property="article:modified_time" content="2026-12-06T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-06T17:13:04Z">
   <meta property="og:locale" content="en_US">
-  <meta property="og:updated_time" content="2026-12-06T00:00:00Z">
+  <meta property="og:updated_time" content="2026-12-06T17:13:04Z">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://fomoreferralcode.github.io/fomoreferralcode/fomo-trading-fees/">
   <meta property="og:site_name" content="Fomo Referral Code CODE10 Hub">
@@ -57,7 +57,7 @@
       "name": "Fomo Trading Fees: The Honest Table (CODE10: 0.50% to 0.45%)",
       "description": "Fomo trading fees, honestly: Solana bands, EVM routes, the $200 three-outcome check, perps, and gas on Solana only.",
       "isPartOf": { "@id": "https://fomoreferralcode.github.io/fomoreferralcode/#website" },
-      "dateModified": "2026-12-06T00:00:00Z",
+      "dateModified": "2026-12-06T17:13:04Z",
       "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["#solana", "#check-200"] }
     },
     {
@@ -100,7 +100,7 @@
       "description": "Open data: Fomo spot fee bands by chain and trade size, the $200 fee-line check, and a 116-code referral code registry with verdicts.",
       "url": "https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-fee-schedule-2026.csv",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "dateModified": "2026-12-06T00:00:00Z",
+      "dateModified": "2026-12-06T17:13:04Z",
       "distribution": [
         { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-fee-schedule-2026.csv", "name": "Fomo fee schedule 2026" },
         { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-referral-codes-2026.csv", "name": "Fomo referral code registry 2026 (116 codes)" }
@@ -193,6 +193,35 @@
       </div>
       <p>At exactly $190 the Help Center gives two answers: the fixed $0.95 floor (from $47.50 to $190) and the 0.50% rate (from $190 up), so with CODE10 the fee is $0.95 or $0.86. The Help Center does not say which one applies at $190.</p>
       <p>On other Solana routes the fee is 0.50% with a $0.95 minimum, and 0.45% with a $0.95 minimum when a code is attached. Which route is available changes from trade to trade, so the quote screen is the final word for a given trade.</p>
+      <p>These are the fees the app charges once it is installed. The install itself is covered in the app guide: <a href="https://fomoreferralcode.github.io/fomoapp/fomo-app-download/">Fomo app download</a>, which starts from the invite link so the code is recorded first.</p>
+    </section>
+
+    <section class="section" id="calculator">
+      <div class="section-head">
+        <h2>Fee calculator</h2>
+        <p>Type a trade size. The calculator uses the same bands as the table above, including the $190 to $211 zone.</p>
+      </div>
+      <div class="card">
+        <h3>Try the numbers</h3>
+        <form class="calc" id="calc-form">
+          <div class="field"><label for="calc-size">Trade size (USDC)</label><input id="calc-size" type="number" min="0" step="any" value="250"></div>
+          <div class="field"><label for="calc-chain">Chain</label>
+            <select id="calc-chain">
+              <option value="solana">Solana (lowest-fee route)</option>
+              <option value="evm">Base / BNB / Monad / Ethereum / Robinhood / Arc / Elysium</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" type="submit" id="calc-run">Calculate</button>
+        </form>
+        <p class="calc-error" id="calc-error" role="alert" hidden>No trade size entered yet. Enter a trade size above 0.</p>
+        <div class="calc-out" aria-live="polite">
+          <div class="calc-cell"><div class="v" id="calc-std">$1.25</div><div class="l">No code</div></div>
+          <div class="calc-cell"><div class="v" id="calc-code">$1.13</div><div class="l">With CODE10</div></div>
+          <div class="calc-cell"><div class="v" id="calc-save">$0.12</div><div class="l">You save</div></div>
+        </div>
+        <p class="calc-zone" id="calc-zone" aria-live="polite" hidden>Note: 190 to 211 USDC is unanswered by the Help Center: 0.95 / 0.0045 = 211.11, so the floor and the percentage rate cross at about $211. The fee above assumes the percentage rate; the $0.95 floor is the other honest outcome.</p>
+        <p class="small">Same math as the open data file and the Python CLI in <a href="../data/fomo-fee-schedule-2026.csv">data/fomo-fee-schedule-2026.csv</a> and <a href="../scripts/fomo_fee_audit.py">scripts/fomo_fee_audit.py</a>.</p>
+      </div>
     </section>
 
     <section class="section" id="evm">
@@ -385,6 +414,49 @@
         item.setAttribute('data-open', open ? 'true' : 'false');
         btn.setAttribute('aria-expanded', open ? 'true' : 'false');
       });
+    });
+    var form = document.getElementById('calc-form');
+    var out = document.querySelector('.calc-out');
+    var sizeInput = document.getElementById('calc-size');
+    var round2 = function (n) { return Math.round(n * 100) / 100; };
+    if (form) form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var size = parseFloat(sizeInput.value);
+      var chain = document.getElementById('calc-chain').value;
+      var err = document.getElementById('calc-error');
+      var zone = document.getElementById('calc-zone');
+      if (isNaN(size) || size <= 0) {
+        if (err) { err.removeAttribute('hidden'); }
+        if (out) { out.setAttribute('hidden', ''); }
+        if (zone) { zone.setAttribute('hidden', ''); }
+        sizeInput.setAttribute('aria-invalid', 'true');
+        sizeInput.setAttribute('aria-describedby', 'calc-error');
+        return;
+      }
+      if (err) { err.setAttribute('hidden', ''); }
+      sizeInput.removeAttribute('aria-invalid');
+      sizeInput.removeAttribute('aria-describedby');
+      var std, disc, discAlt = null;
+      if (chain === 'solana') {
+        if (size < 5) { std = 0.10; disc = 0.10; }
+        else if (size < 47.5) { std = round2(size * 0.02); disc = std; }
+        else if (size < 190) { std = 0.95; disc = 0.95; }
+        else if (size <= 211) { std = round2(size * 0.005); disc = round2(std * 0.9); if (disc !== 0.95) { discAlt = 0.95; } }
+        else { std = round2(size * 0.005); disc = round2(std * 0.9); }
+      } else { std = round2(size * 0.005); disc = round2(std * 0.9); }
+      var save = round2(std - disc);
+      var money = function (n) { return '$' + n.toFixed(2); };
+      document.getElementById('calc-std').textContent = money(std);
+      if (discAlt === null) {
+        document.getElementById('calc-code').textContent = money(disc);
+        document.getElementById('calc-save').textContent = money(save);
+        if (zone) { zone.setAttribute('hidden', ''); }
+      } else {
+        document.getElementById('calc-code').textContent = money(disc) + ' or ' + money(discAlt);
+        document.getElementById('calc-save').textContent = money(save) + ' or ' + money(round2(std - discAlt));
+        if (zone) { zone.removeAttribute('hidden'); }
+      }
+      if (out) { out.removeAttribute('hidden'); }
     });
     var menuBtn = document.querySelector('.nav-menu-btn');
     var mobileNav = document.getElementById('mobile-nav');
