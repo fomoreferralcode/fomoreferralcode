@@ -156,11 +156,13 @@
         <div class="hero-side">
           <div class="code-card">
             <p class="code-card-label">Referral code</p>
+            <p class="code-sub">10% off spot fees · 0.50% → 0.45% per trade · Solana gas covered by Fomo</p>
             <div class="code-row">
               <input class="code-input" type="text" value="CODE10" size="6" readonly aria-label="Referral code">
               <button class="btn btn-ghost" type="button" data-copy="CODE10">Copy CODE10</button>
               <span class="visually-hidden" aria-live="polite"></span>
             </div>
+            <p class="copy-status" aria-hidden="true"></p>
             <a class="btn btn-primary btn-block" href="https://fomo.family/r/CODE10">Join With CODE10</a>
             <p class="code-note">If you have not traded yet, ask support to attach CODE10. The steps are below.</p>
             <div class="qr">
@@ -236,19 +238,19 @@
       </div>
       <div class="faq">
         <div class="faq-item" data-open="true">
-          <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-panel-1">Can I add a Fomo referral code after sign-up?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-panel-1">Can I add a Fomo referral code after sign-up?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-1"><div class="faq-panel-inner"><p>Yes, but only before your first trade and only if no referrer is recorded on your account. Ask in-app support to attach the code. After your first trade there is no way to add one.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-2">Can support change my referrer to a different code?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-2">Can support change my referrer to a different code?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-2"><div class="faq-panel-inner"><p>No. A referrer that is already recorded cannot be removed or changed to a different one. Support can only attach a code where none is recorded, and only before the first trade.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-3">I signed up through a token link on X. Can I add a friend's code?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-3">I signed up through a token link on X. Can I add a friend's code?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-3"><div class="faq-panel-inner"><p>No. If you created your account from a Solana token link on X, a referral is recorded on it at signup and the fee discount applies on its own, so a friend's code cannot be added to it afterwards.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-4">I already traded. Is there any way to add a code now?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-4">I already traded. Is there any way to add a code now?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-4"><div class="faq-panel-inner"><p>No. After your first trade there is no way to add a referral code, and a recorded referrer cannot be changed. The discount is lost for that account.</p></div></div>
         </div>
       </div>
@@ -310,10 +312,23 @@
 
   <script>
   (function () {
+    document.documentElement.classList.add('js');
     document.querySelectorAll('[data-copy]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var text = btn.getAttribute('data-copy');
-        var done = function () { btn.textContent = 'Copied'; var status = btn.parentElement ? btn.parentElement.querySelector('.visually-hidden') : null; if (status) { status.textContent = 'Copied'; } setTimeout(function () { btn.textContent = 'Copy ' + text; if (status) { status.textContent = ''; } }, 2000); };
+        var done = function () {
+          btn.textContent = 'Copied';
+          var status = btn.parentElement ? btn.parentElement.querySelector('.visually-hidden') : null;
+          var card = btn.closest ? btn.closest('.code-card') : null;
+          var visible = card ? card.querySelector('.copy-status') : null;
+          if (status) { status.textContent = 'CODE10 copied to clipboard'; }
+          if (visible) { visible.textContent = 'CODE10 copied to clipboard'; }
+          setTimeout(function () {
+            btn.textContent = 'Copy ' + text;
+            if (status) { status.textContent = ''; }
+            if (visible) { visible.textContent = ''; }
+          }, 2000);
+        };
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(text).then(done, function () { fallback(); });
         } else { fallback(); }

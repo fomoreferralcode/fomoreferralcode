@@ -184,11 +184,13 @@
         <div class="hero-side">
           <div class="code-card">
             <p class="code-card-label">Referral code</p>
+            <p class="code-sub">10% off spot fees · 0.50% → 0.45% per trade · Solana gas covered by Fomo</p>
             <div class="code-row">
               <input class="code-input" type="text" value="CODE10" size="6" readonly aria-label="Referral code">
               <button class="btn btn-ghost" type="button" data-copy="CODE10">Copy CODE10</button>
               <span class="visually-hidden" aria-live="polite"></span>
             </div>
+            <p class="copy-status" aria-hidden="true"></p>
             <a class="btn btn-primary btn-block" href="https://fomo.family/r/CODE10">Join With CODE10</a>
             <p class="code-note">The invite link opens fomo.family with CODE10 attached. The code must be in place before your first trade.</p>
             <div class="qr">
@@ -266,18 +268,18 @@
       </div>
       <div class="card">
         <h3>Try the numbers</h3>
-        <div class="calc">
-          <div class="field"><label for="calc-size">Trade size (USDC)</label><input id="calc-size" type="number" min="1" step="1" value="250"></div>
+        <form class="calc" id="calc-form">
+          <div class="field"><label for="calc-size">Trade size (USDC)</label><input id="calc-size" type="number" min="0" step="any" value="250"></div>
           <div class="field"><label for="calc-chain">Chain</label>
             <select id="calc-chain">
               <option value="solana">Solana (lowest-fee route)</option>
               <option value="evm">Base / BNB / Monad / Ethereum / Robinhood / Arc / Elysium</option>
             </select>
           </div>
-          <button class="btn btn-primary" type="button" id="calc-run">Calculate</button>
-        </div>
+          <button class="btn btn-primary" type="submit" id="calc-run">Calculate</button>
+        </form>
         <p class="calc-error" id="calc-error" role="alert" hidden>Enter a trade size above 0.</p>
-        <div class="calc-out">
+        <div class="calc-out" aria-live="polite">
           <div class="calc-cell"><div class="v" id="calc-std">$1.25</div><div class="l">No code</div></div>
           <div class="calc-cell"><div class="v" id="calc-code">$1.13</div><div class="l">With CODE10</div></div>
           <div class="calc-cell"><div class="v" id="calc-save">$0.12</div><div class="l">You save</div></div>
@@ -423,27 +425,27 @@ python3 scripts/fomo_fee_audit.py --audit-registry data/fomo-referral-codes-2026
       </div>
       <div class="faq">
         <div class="faq-item" data-open="true">
-          <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-panel-1">What does CODE10 do?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-panel-1">What does CODE10 do?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-1"><div class="faq-panel-inner"><p>CODE10 is a Fomo referral code. It gives a 10% discount on spot trading fees, from 0.50% to 0.45% per trade, when it is applied before your first trade. The discount applies to the percentage rate only: the 0.05% rate on lowered-fee major tokens and the fixed amounts on small Solana trades stay the same.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-2">Can I add CODE10 after I already traded?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-2">Can I add CODE10 after I already traded?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-2"><div class="faq-panel-inner"><p>No. A referral code can be applied only until your first trade. After your first trade there is no way to add one. If you signed up and have not traded yet and no referrer is recorded, in-app support can attach a code for you.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-3">Can a recorded referrer be changed?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-3">Can a recorded referrer be changed?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-3"><div class="faq-panel-inner"><p>No. A referrer that is already recorded cannot be removed or changed to a different one. This is stated in the Fomo Help Center, article 15171268.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-4">Which Fomo referral code gives the most?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-4">Which Fomo referral code gives the most?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-4"><div class="faq-panel-inner"><p>Every valid Fomo referral code gives the same 10% discount. No code gives 50% or 100% off. Cashback promises from code owners, such as DEAL 17.5% or JOIN2026 15%, are paid by the owner if they are paid at all, and no payout at the promised rate has been verified.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-5">How do I check that CODE10 worked?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-5">How do I check that CODE10 worked?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-5"><div class="faq-panel-inner"><p>Make a first trade and read the fee line on the quote. On a $200 Solana trade the fee is $0.90 with the code and the percentage rate, $0.95 with the code and the fixed floor, or $1.00 with no code. A $250 trade costs $1.13 with CODE10 and $1.25 without it.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-6">Does CODE10 cover gas?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-6">Does CODE10 cover gas?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-6"><div class="faq-panel-inner"><p>No. The code discounts the trading fee only. Fomo covers network gas, priority fees, and token rent on Solana only. On every other network, network fees are paid by you on top of the 0.50% fee.</p></div></div>
         </div>
       </div>
@@ -509,10 +511,23 @@ python3 scripts/fomo_fee_audit.py --audit-registry data/fomo-referral-codes-2026
 
   <script>
   (function () {
+    document.documentElement.classList.add('js');
     document.querySelectorAll('[data-copy]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var text = btn.getAttribute('data-copy');
-        var done = function () { btn.textContent = 'Copied'; var status = btn.parentElement ? btn.parentElement.querySelector('.visually-hidden') : null; if (status) { status.textContent = 'Copied'; } setTimeout(function () { btn.textContent = 'Copy ' + text; if (status) { status.textContent = ''; } }, 2000); };
+        var done = function () {
+          btn.textContent = 'Copied';
+          var status = btn.parentElement ? btn.parentElement.querySelector('.visually-hidden') : null;
+          var card = btn.closest ? btn.closest('.code-card') : null;
+          var visible = card ? card.querySelector('.copy-status') : null;
+          if (status) { status.textContent = 'CODE10 copied to clipboard'; }
+          if (visible) { visible.textContent = 'CODE10 copied to clipboard'; }
+          setTimeout(function () {
+            btn.textContent = 'Copy ' + text;
+            if (status) { status.textContent = ''; }
+            if (visible) { visible.textContent = ''; }
+          }, 2000);
+        };
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(text).then(done, function () { fallback(); });
         } else { fallback(); }
@@ -532,24 +547,38 @@ python3 scripts/fomo_fee_audit.py --audit-registry data/fomo-referral-codes-2026
         btn.setAttribute('aria-expanded', open ? 'true' : 'false');
       });
     });
-    var run = document.getElementById('calc-run');
-    if (run) run.addEventListener('click', function () {
-      var size = parseFloat(document.getElementById('calc-size').value);
+    var form = document.getElementById('calc-form');
+    var out = document.querySelector('.calc-out');
+    var sizeInput = document.getElementById('calc-size');
+    var round2 = function (n) { return Math.round(n * 100) / 100; };
+    if (form) form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var size = parseFloat(sizeInput.value);
       var chain = document.getElementById('calc-chain').value;
       var err = document.getElementById('calc-error');
-      if (!size || size <= 0) { if (err) { err.removeAttribute('hidden'); } return; }
+      if (isNaN(size) || size <= 0) {
+        if (err) { err.removeAttribute('hidden'); }
+        if (out) { out.setAttribute('hidden', ''); }
+        sizeInput.setAttribute('aria-invalid', 'true');
+        sizeInput.setAttribute('aria-describedby', 'calc-error');
+        return;
+      }
       if (err) { err.setAttribute('hidden', ''); }
+      sizeInput.removeAttribute('aria-invalid');
+      sizeInput.removeAttribute('aria-describedby');
       var std, disc;
       if (chain === 'solana') {
         if (size < 5) { std = 0.10; disc = 0.10; }
-        else if (size < 47.5) { std = size * 0.02; disc = std; }
+        else if (size < 47.5) { std = round2(size * 0.02); disc = std; }
         else if (size < 190) { std = 0.95; disc = 0.95; }
-        else { std = size * 0.005; disc = std * 0.9; }
-      } else { std = size * 0.005; disc = std * 0.9; }
+        else { std = round2(size * 0.005); disc = round2(std * 0.9); }
+      } else { std = round2(size * 0.005); disc = round2(std * 0.9); }
+      var save = round2(std - disc);
       var money = function (n) { return '$' + n.toFixed(2); };
       document.getElementById('calc-std').textContent = money(std);
       document.getElementById('calc-code').textContent = money(disc);
-      document.getElementById('calc-save').textContent = money(std - disc);
+      document.getElementById('calc-save').textContent = money(save);
+      if (out) { out.removeAttribute('hidden'); }
     });
     var menuBtn = document.querySelector('.nav-menu-btn');
     var mobileNav = document.getElementById('mobile-nav');

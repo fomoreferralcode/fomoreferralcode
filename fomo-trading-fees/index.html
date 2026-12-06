@@ -156,11 +156,13 @@
         <div class="hero-side">
           <div class="code-card">
             <p class="code-card-label">Referral code</p>
+            <p class="code-sub">10% off spot fees · 0.50% → 0.45% per trade · Solana gas covered by Fomo</p>
             <div class="code-row">
               <input class="code-input" type="text" value="CODE10" size="6" readonly aria-label="Referral code">
               <button class="btn btn-ghost" type="button" data-copy="CODE10">Copy CODE10</button>
               <span class="visually-hidden" aria-live="polite"></span>
             </div>
+            <p class="copy-status" aria-hidden="true"></p>
             <a class="btn btn-primary btn-block" href="https://fomo.family/r/CODE10">Join With CODE10</a>
             <p class="code-note">The code discounts the percentage rate only. Fixed small-trade amounts stay the same.</p>
             <div class="qr">
@@ -257,19 +259,19 @@
       </div>
       <div class="faq">
         <div class="faq-item" data-open="true">
-          <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-panel-1">What is the Fomo trading fee?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-panel-1">What is the Fomo trading fee?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-1"><div class="faq-panel-inner"><p>The standard spot fee is 0.50% per trade on the percentage tier. With a referral code such as CODE10 it is 0.45%. On the Solana lowest-fee route, small trades use fixed amounts instead: $0.10 under $5, 2% from $5 to under $47.50, and a $0.95 floor from $47.50 to $190.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-2">Why is my $200 Fomo trade fee $0.95 and not $0.90?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-2">Why is my $200 Fomo trade fee $0.95 and not $0.90?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-2"><div class="faq-panel-inner"><p>A $200 trade can honestly cost $0.90 or $0.95 with a code. $0.90 is the percentage rate (0.45% of $200). $0.95 is the fixed floor. The Help Center does not say whether the floor applies with a code in the $190 to $211 zone. Either amount proves the code is active; $1.00 would prove it is not.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-3">Does Fomo cover gas?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-3">Does Fomo cover gas?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-3"><div class="faq-panel-inner"><p>On Solana only. Fomo covers network gas, priority fees, and token rent on Solana. On every other network, network fees are paid by you on top of the 0.50% fee.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-4">What are Fomo perps fees?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-4">What are Fomo perps fees?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-4"><div class="faq-panel-inner"><p>Perps taker fees are about 0.095% per leg, or about $1.90 per $1,000 round trip. No referral discount on perps has been verified.</p></div></div>
         </div>
       </div>
@@ -335,10 +337,23 @@
 
   <script>
   (function () {
+    document.documentElement.classList.add('js');
     document.querySelectorAll('[data-copy]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var text = btn.getAttribute('data-copy');
-        var done = function () { btn.textContent = 'Copied'; var status = btn.parentElement ? btn.parentElement.querySelector('.visually-hidden') : null; if (status) { status.textContent = 'Copied'; } setTimeout(function () { btn.textContent = 'Copy ' + text; if (status) { status.textContent = ''; } }, 2000); };
+        var done = function () {
+          btn.textContent = 'Copied';
+          var status = btn.parentElement ? btn.parentElement.querySelector('.visually-hidden') : null;
+          var card = btn.closest ? btn.closest('.code-card') : null;
+          var visible = card ? card.querySelector('.copy-status') : null;
+          if (status) { status.textContent = 'CODE10 copied to clipboard'; }
+          if (visible) { visible.textContent = 'CODE10 copied to clipboard'; }
+          setTimeout(function () {
+            btn.textContent = 'Copy ' + text;
+            if (status) { status.textContent = ''; }
+            if (visible) { visible.textContent = ''; }
+          }, 2000);
+        };
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(text).then(done, function () { fallback(); });
         } else { fallback(); }
