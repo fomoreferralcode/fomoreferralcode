@@ -83,6 +83,7 @@ code { font-size: 0.9em; }
 .nav {
   position: sticky; top: 0; z-index: 40;
   background: rgba(9, 9, 11, 0.7);
+  /* Blur keeps nav text readable over page content while the bar is sticky. */
   backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-soft);
 }
@@ -251,6 +252,8 @@ td.mono { font-family: var(--mono); }
 .field input:focus-visible, .field select:focus-visible { outline: 2px solid #34d399; outline-offset: 2px; border-color: var(--accent); }
 .calc-out { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin-top: 1rem; }
 .calc-out[hidden] { display: none; }
+.calc-zone { font-size: 0.875rem; color: var(--muted); margin-top: 0.75rem; }
+.calc-zone[hidden] { display: none; }
 .calc-cell { border: 1px solid var(--border); border-radius: 0.75rem; padding: 0.75rem; text-align: center; }
 .calc-cell .v { font-family: var(--mono); font-weight: 700; font-size: 1.1rem; color: var(--text); }
 .calc-cell .l { font-size: 0.75rem; color: var(--muted); }
@@ -271,7 +274,7 @@ td.mono { font-family: var(--mono); }
 @media (min-width: 768px) { .footer-grid { grid-template-columns: repeat(3, 1fr); } }
 .footer h3 { font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
 .footer ul { list-style: none; padding: 0; margin: 0; font-size: 0.875rem; }
-.footer a { padding: 0.375rem 0; }
+.footer a { padding: 0.625rem 0; }
 .footer li { margin-bottom: 0.375rem; }
 .footer-base { border-top: 1px solid var(--border); margin-top: 2.5rem; padding-top: 1.5rem; font-size: 0.85rem; color: var(--muted); }
 .breadcrumb { font-size: 0.85rem; color: var(--muted); margin-bottom: 1rem; }

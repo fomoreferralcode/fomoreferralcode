@@ -156,7 +156,7 @@
         <div class="hero-side">
           <div class="code-card">
             <p class="code-card-label">Referral code</p>
-            <p class="code-sub">10% off spot fees · 0.50% → 0.45% per trade · Solana gas covered by Fomo</p>
+            <p class="code-sub">10% off spot fees · <span class="strike">0.50%</span> &rarr; <strong>0.45%</strong> per trade · Solana gas covered by Fomo</p>
             <div class="code-row">
               <input class="code-input" type="text" value="CODE10" size="6" readonly aria-label="Referral code">
               <button class="btn btn-ghost" type="button" data-copy="CODE10">Copy CODE10</button>
@@ -329,14 +329,27 @@
             if (visible) { visible.textContent = ''; }
           }, 2000);
         };
+        var fail = function () {
+          var status = btn.parentElement ? btn.parentElement.querySelector('.visually-hidden') : null;
+          var card = btn.closest ? btn.closest('.code-card') : null;
+          var visible = card ? card.querySelector('.copy-status') : null;
+          if (status) { status.textContent = 'Copy failed, long-press the code'; }
+          if (visible) { visible.textContent = 'Copy failed, long-press the code'; }
+          setTimeout(function () {
+            if (status) { status.textContent = ''; }
+            if (visible) { visible.textContent = ''; }
+          }, 4000);
+        };
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(text).then(done, function () { fallback(); });
         } else { fallback(); }
         function fallback() {
           var t = document.createElement('textarea');
           t.value = text; document.body.appendChild(t); t.select();
-          try { document.execCommand('copy'); done(); } catch (e) { /* clipboard unavailable */ }
+          var ok = false;
+          try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
           document.body.removeChild(t);
+          if (ok) { done(); } else { fail(); }
         }
       });
     });

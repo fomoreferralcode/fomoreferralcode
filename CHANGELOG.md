@@ -1,5 +1,14 @@
 # Changelog - fomoreferralcode/fomoreferralcode
 
+## 6 December 2026 - D2 trust + consistency (calculator zone, copy error, footer touch, unsourced claims, check-fees, ghost promises)
+
+- Calculator now shows both honest outcomes in the $190-$211 zone ($190: $0.86 or $0.95; $200: $0.90 or $0.95) with the zone note from the CLI, and hides the note on error. Empty state now says why it is empty: "No trade size entered yet. Enter a trade size above 0."
+- Copy failure is no longer silent: when clipboard.writeText and the execCommand fallback both fail, the code card shows "Copy failed, long-press the code" (all 5 pages).
+- Footer links now have 0.625rem vertical padding (about 40px touch target). Nav blur keeps a one-line purpose comment in styles.css.
+- Code-card dialect unified to the family style: struck-through 0.50% and bold 0.45% (all 5 pages).
+- Removed the unsourced "There is no lengthy verification at sign-up." claim from the how-to-enter page; the Apple ID / Google sign-in fact stays.
+- scripts/fomo_fee_audit.py gains --check-fees, ported from the app checker: it validates every fee-table row in index.html, fomo-trading-fees, and README.md against the fee bands (17 rows, PASS; fails on a deliberately wrong $250 row).
+
 ## 6 December 2026 - Fase A (audit fixes: $190 two outcomes, code entry, registry, CLI)
 
 - $190 now shows two honest outcomes everywhere: hub index table $0.95 or $0.86 (saved $0.00 or $0.09), fees page tier row kept with a boundary note, README prosa rewritten to the two-outcome wording. The "starts to matter at $190" prosa is gone from the index and the README.
