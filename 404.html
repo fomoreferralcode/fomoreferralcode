@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="/fomoreferralcode/assets/styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="nav">
     <div class="wrap nav-inner">
       <a class="brand" href="/fomoreferralcode/"><span class="brand-mark">C10</span> Fomo Referral Code CODE10</a>
@@ -23,11 +24,18 @@
         <a href="/fomoreferralcode/which-fomo-referral-code-gives-the-most/">Which code gives most</a>
         <a href="/fomoreferralcode/fomo-trading-fees/">Fees</a>
       </nav>
-      <a class="nav-cta" href="https://fomo.family/r/CODE10">Apply CODE10</a>
+      <button class="nav-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">Menu</button>
+      <a class="nav-cta" href="https://fomo.family/r/CODE10">Join With CODE10</a>
+    </div>
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="/fomoreferralcode/how-to-enter-fomo-referral-code/">How to enter</a>
+      <a href="/fomoreferralcode/can-i-add-fomo-referral-code-after-signup/">After sign-up</a>
+      <a href="/fomoreferralcode/which-fomo-referral-code-gives-the-most/">Which code gives most</a>
+      <a href="/fomoreferralcode/fomo-trading-fees/">Fees</a>
     </div>
   </header>
 
-  <main class="wrap">
+  <main class="wrap" id="main">
     <section class="section">
       <div class="section-head">
         <p class="kicker"><span class="dot"></span> 404 - Page not found</p>
@@ -63,5 +71,23 @@
       </div>
     </div>
   </footer>
+  <script>
+  (function () {
+    var menuBtn = document.querySelector('.nav-menu-btn');
+    var mobileNav = document.getElementById('mobile-nav');
+    if (menuBtn && mobileNav) {
+      var setMenu = function (open) {
+        if (open) { mobileNav.removeAttribute('hidden'); } else { mobileNav.setAttribute('hidden', ''); }
+        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      };
+      menuBtn.addEventListener('click', function () { setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'); });
+      mobileNav.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && menuBtn.getAttribute('aria-expanded') === 'true') { setMenu(false); menuBtn.focus(); }
+      });
+      window.addEventListener('resize', function () { if (window.innerWidth >= 1024) { setMenu(false); } });
+    }
+  })();
+  </script>
 </body>
 </html>

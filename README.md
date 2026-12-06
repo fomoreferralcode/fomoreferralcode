@@ -1,41 +1,140 @@
 # Fomo Referral Code CODE10 Hub
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Checked](https://img.shields.io/badge/Checked-6%20December%202026-emerald.svg)](https://fomoreferralcode.github.io/fomoreferralcode/)
-[![Data](https://img.shields.io/badge/Open%20Data-CSV%20%2B%20JSON-blue.svg)](https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-fee-schedule-2026.csv)
-[![Python](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](scripts/fomo_fee_audit.py)
+[![Checked 6 December 2026](https://img.shields.io/badge/Checked-6%20December%202026-emerald.svg)](https://github.com/fomoreferralcode/fomoreferralcode/blob/main/CHANGELOG.md)
+[![Code CODE10](https://img.shields.io/badge/Code-CODE10-10b981.svg)](https://fomo.family/r/CODE10)
+[![Spot fee 0.50% to 0.45%](https://img.shields.io/badge/Spot%20fee-0.50%25%20to%200.45%25-10b981.svg)](https://fomoreferralcode.github.io/fomoreferralcode/fomo-trading-fees/)
+[![Open Data](https://img.shields.io/badge/Open%20Data-CSV%20%2B%20JSON-blue.svg)](https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-referral-codes-2026.csv)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://github.com/fomoreferralcode/fomoreferralcode/blob/main/LICENSE)
 
-Independent open-source referral verification resource. Not affiliated with FOMO Labs, Inc.
+**Fomo referral code CODE10 cuts spot trading fees by 10%, from 0.50% to 0.45% per trade, when applied before the first trade. This repo is the open hub for that code: the fee table, the 116-code registry, and a Python CLI that checks the numbers.**
 
-## Quick Answers
+Live site: https://fomoreferralcode.github.io/fomoreferralcode/
 
-- **Verified code:** CODE10 — 10% off Fomo spot fees, from 0.50% to 0.45% per trade. Apply at https://fomo.family/r/CODE10
-- **How to enter:** Paste the code on the "Enter referral code" screen before tapping "Finish setup", before the first trade.
-- **After sign-up:** Yes, but only before the first trade and only if no referrer is recorded. Ask in-app support (Portfolio, gear icon, Help and Support, Contact support).
-- **Which code gives the most:** Every valid code gives the same 10%. GET100 (100%) and TRADINGFEE (50%) are false. DEAL 17.5% and JOIN2026 15% cashback are owner promises, IF paid.
-- **Fee check:** A $200 trade costs $0.90 or $0.95 with CODE10, $1.00 without it. A $250 trade costs $1.13 with CODE10, $1.25 without it.
-- **Gas and perps:** Gas is covered on Solana only. Perps taker fees are about 0.095% per leg, about $1.90 per $1,000 round trip. No referral discount on perps has been verified.
+Join with CODE10: https://fomo.family/r/CODE10
 
-## Table of Contents
+Checked 6 December 2026 against Fomo Help Center articles 15171268, 14436214, 14436558, and 15453645. Independent open-source referral verification resource. Not affiliated with FOMO Labs, Inc.
 
-- [Fomo Referral Code CODE10: 10% Off Spot Fees (0.50% to 0.45%)](https://fomoreferralcode.github.io/fomoreferralcode/)
-- [How to Enter a Fomo Referral Code: 6 Steps That Keep the Discount](https://fomoreferralcode.github.io/fomoreferralcode/how-to-enter-fomo-referral-code/)
-- [Can I Add a Fomo Referral Code After Sign-Up? The 0-Trade Window](https://fomoreferralcode.github.io/fomoreferralcode/can-i-add-fomo-referral-code-after-signup/)
-- [Which Fomo Referral Code Gives the Most? All Valid Codes Give 10%](https://fomoreferralcode.github.io/fomoreferralcode/which-fomo-referral-code-gives-the-most/)
-- [Fomo Trading Fees: The Honest Table](https://fomoreferralcode.github.io/fomoreferralcode/fomo-trading-fees/)
-- [Open Data](#open-data)
-- [Fee Audit CLI](#fee-audit-cli)
+## Contents
+
+- [Quick answers](#quick-answers)
+- [The fee check](#the-fee-check)
+- [Pages](#pages)
+- [Related sites and repos](#related-sites-and-repos)
+- [What this hub is not](#what-this-hub-is-not)
+- [Open data](#open-data)
+- [Fee audit CLI](#fee-audit-cli)
+- [How to verify and contribute](#how-to-verify-and-contribute)
+- [File map](#file-map)
 - [Sources](#sources)
+- [Changelog](#changelog)
+- [Disclaimer](#disclaimer)
 - [License](#license)
 
-## File Map
+## Quick answers
+
+- **Verified code:** CODE10. 10% off Fomo spot fees, from 0.50% to 0.45% per trade. Apply at https://fomo.family/r/CODE10
+- **How to enter:** Paste the code on the "Enter referral code" screen before tapping "Finish setup", before the first trade.
+- **Can I add a code after sign-up?** Yes, but only before the first trade and only if no referrer is recorded yet. Ask in-app support (Portfolio, gear icon, Help and Support, Contact support). After the first trade, the referrer is locked and cannot be changed.
+- **Which code gives the most?** Every valid code gives the same 10%. GET100 (100%) and TRADINGFEE (50%) are false. Fomo pays no cashback itself (Terms 8.3). DEAL 17.5% and JOIN2026 15% are promises by the code owners, paid by them if paid at all, outside the app.
+- **What does the referrer earn?** 25% of the fee the referred trader pays, paid by Fomo out of its own fee, not added to the trade. On a $250 trade with CODE10 the fee is $1.13 and the referrer share is $0.28.
+- **Gas and perps:** Gas, priority fees, and first SPL token rent are covered on Solana only. Perps taker fees are about 0.095% per leg, about $1.90 per $1,000 round trip. No referral discount on perps has been verified.
+
+## The fee check
+
+Solana lowest-fee route. The 10% discount only moves the percentage rate, so it changes nothing below $190 and starts to matter at $190 and above.
+
+| Trade size | No code | With CODE10 |
+|---|---:|---:|
+| $5 | $0.10 | $0.10 |
+| $25 | $0.50 | $0.50 |
+| $75 | $0.95 | $0.95 |
+| $190 | $0.95 | $0.95 or $0.86 |
+| $200 | $1.00 | $0.90 or $0.95 |
+| $250 | $1.25 | $1.13 |
+| $1,000 | $5.00 | $4.50 |
+
+The $190 to $211 zone has two honest outcomes. The Help Center does not say whether the percentage rate or the $0.95 floor applies there (0.95 / 0.0045 = 211.11). At $200, $0.90 means the code is active and the rate applied, $0.95 means the code is active and the floor applied, and $1.00 means the code is not active. Run `python3 scripts/fomo_fee_audit.py --check-200` to see the same check.
+
+## Pages
+
+| Page | What it answers |
+|---|---|
+| [Fomo Referral Code CODE10: 10% Off Spot Fees (0.50% to 0.45%)](https://fomoreferralcode.github.io/fomoreferralcode/) | The code, the fee check, the debunk table, the registry |
+| [How to Enter a Fomo Referral Code: 6 Steps (CODE10)](https://fomoreferralcode.github.io/fomoreferralcode/how-to-enter-fomo-referral-code/) | Six steps in the right order, plus the mistakes that lose the discount |
+| [Can I Add a Fomo Referral Code After Sign-Up? The 0-Trade Window](https://fomoreferralcode.github.io/fomoreferralcode/can-i-add-fomo-referral-code-after-signup/) | The 0-trade window, the support path, the X cashtag lock |
+| [Which Fomo Referral Code Gives the Most? All Valid Codes Give 10%](https://fomoreferralcode.github.io/fomoreferralcode/which-fomo-referral-code-gives-the-most/) | Every valid code gives 10%, with the false claims named |
+| [Fomo Trading Fees: The Honest Table (CODE10: 0.50% to 0.45%)](https://fomoreferralcode.github.io/fomoreferralcode/fomo-trading-fees/) | The full fee table by chain and trade size |
+
+## Related sites and repos
+
+| Site or repo | Role |
+|---|---|
+| [referralcode.site](https://referralcode.site/) | Main site. 82 pages on the Fomo referral code, fees, safety, and comparisons. This hub is its open-data mirror. |
+| [Fomo Family guide](https://fomoreferralcode.github.io/fomofamily/) ([repo](https://github.com/fomoreferralcode/fomofamily)) | Branded front door for the "Fomo Family" phrase: what it is, how to join, the referral program, clans. |
+| [Fomo App guide](https://fomoreferralcode.github.io/fomoapp/) ([repo](https://github.com/fomoreferralcode/fomoapp)) | App-first front door: download, how to use the app, how to trade, the APK debunk. |
+| [Hugging Face datasets](https://huggingface.co/fomofamily) | Open datasets behind the fee and registry numbers. |
+| [Fee calculator space](https://huggingface.co/spaces/fomofamily/fomo-fee-calculator) | Interactive fee calculator. |
+| [npm package](https://www.npmjs.com/package/fomo-fee-calculator-code10) | Fee calculator as an npm package. |
+| [Perplexity: Is Fomo legit?](https://www.perplexity.ai/session/305888d3-239e-4a46-bdae-816ed362e97e) | Legitimacy thread, sourced from the main site. |
+
+Site files: [sitemap.xml](https://fomoreferralcode.github.io/fomoreferralcode/sitemap.xml) | [feed.xml](https://fomoreferralcode.github.io/fomoreferralcode/feed.xml) | [llms.txt](https://fomoreferralcode.github.io/fomoreferralcode/llms.txt) | [robots.txt](https://fomoreferralcode.github.io/fomoreferralcode/robots.txt)
+
+## What this hub is not
+
+- Not a download guide. App download and trade guides belong to the `fomoapp` repo.
+- Not the Fomo Family guide. The branded front door belongs to the `fomofamily` repo.
+- Not a promise of earnings. The referral program pays the referrer 25% of the referred fee, but this hub states the rate, not a result.
+- Not a review. This hub does not score the app, does not name tokens, and gives no trading strategy.
+- Not affiliated with FOMO Labs, Inc. This is an independent open-source referral verification resource.
+
+## Open data
+
+| File | What it holds |
+|---|---|
+| [data/fomo-fee-schedule-2026.csv](https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-fee-schedule-2026.csv) | Fee bands by chain and trade size, the $200 fee-line check, perps. CC BY 4.0. |
+| [data/fomo-referral-codes-2026.csv](https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-referral-codes-2026.csv) | 116-code referral code registry with verdicts, checked 1 December 2026. Sourced from the referralcode.site registry. CC BY 4.0. |
+| [data/fomo-quick-answers-2026.json](https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-quick-answers-2026.json) | Quick answers, verified against the Fomo Help Center. CC BY 4.0. |
+
+## Fee audit CLI
+
+Python 3, standard library only, no install step.
+
+```bash
+python3 scripts/fomo_fee_audit.py 250
+python3 scripts/fomo_fee_audit.py 250 --chain base --json
+python3 scripts/fomo_fee_audit.py --check-200
+python3 scripts/fomo_fee_audit.py --audit-registry data/fomo-referral-codes-2026.csv
+```
+
+Sample output for a $250 Solana trade:
+
+```text
+Fomo Spot Quote | Chain=solana | Order=$250.00 | 190 USDC and above percentage tier (0.50% -> 0.45% with CODE10)
+Standard Fee: $1.2500 -> With CODE10: $1.1250 (saved $0.1250)
+Referrer earns 25% of the paid fee: $0.2812
+Gas Policy: Solana gas, priority fees, and token rent covered by Fomo
+```
+
+## How to verify and contribute
+
+1. Re-check the fact against the Help Center article named in Sources. Article numbers are the anchor, not a search result.
+2. Re-run the CLI for any fee number: `python3 scripts/fomo_fee_audit.py <amount>`.
+3. If a number is wrong, open a GitHub issue with the article link, the old value, and the new value. Do not open a pull request that only changes a number without a source.
+4. If a fix lands, update three places in the same change: the page, the README "Checked" date, and `CHANGELOG.md`.
+5. Never add referral counts or earnings. Those numbers are private and are never published here.
+
+## File map
 
 ```text
 fomoreferralcode/
 ├── .nojekyll
 ├── 404.html
+├── CHANGELOG.md
+├── LICENSE
+├── LICENSE-CODE
 ├── README.md
 ├── feed.xml
+├── google31dc725f943d920c.html
 ├── llms.txt
 ├── robots.txt
 ├── sitemap.xml
@@ -53,32 +152,22 @@ fomoreferralcode/
     └── fomo_fee_audit.py
 ```
 
-## Open Data
-
-- `data/fomo-fee-schedule-2026.csv` — Fee bands by chain and trade size, the $200 fee-line check, perps. CC BY 4.0.
-- `data/fomo-referral-codes-2026.csv` — 116-code referral code registry with verdicts. Sourced from the referralcode.site registry.
-- `data/fomo-quick-answers-2026.json` — Quick answers, verified against the Fomo Help Center.
-
-## Fee Audit CLI
-
-```bash
-python3 scripts/fomo_fee_audit.py 250
-python3 scripts/fomo_fee_audit.py 250 --chain base --json
-python3 scripts/fomo_fee_audit.py --check-200
-python3 scripts/fomo_fee_audit.py --audit-registry data/fomo-referral-codes-2026.csv
-```
-
 ## Sources
 
-- Fomo Help Center 15171268: How referral codes and fee discounts work — https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work
-- Fomo Help Center 14436214: Trading fees on Fomo — https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo
-- Fomo Help Center 14436558: Supported blockchains — https://help.fomo.family/en/articles/14436558-supported-blockchains
-- Fomo Help Center 15453645: Perps trading fees — https://help.fomo.family/en/articles/15453645-perps-trading-fees
+- Fomo Help Center 15171268: How referral codes and fee discounts work - https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work
+- Fomo Help Center 14436214: Trading fees on Fomo - https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo
+- Fomo Help Center 14436558: Supported blockchains - https://help.fomo.family/en/articles/14436558-supported-blockchains
+- Fomo Help Center 15453645: Perps trading fees - https://help.fomo.family/en/articles/15453645-perps-trading-fees
+- Fomo Terms, Section 8.3: referral terms, no native cashback - https://fomo.family/terms
 - Main site: https://referralcode.site/
 - Hugging Face datasets: https://huggingface.co/fomofamily
 - Fee calculator space: https://huggingface.co/spaces/fomofamily/fomo-fee-calculator
 - npm package: https://www.npmjs.com/package/fomo-fee-calculator-code10
-- Perplexity: Is Fomo legit? — https://www.perplexity.ai/session/305888d3-239e-4a46-bdae-816ed362e97e
+- Perplexity: Is Fomo legit? - https://www.perplexity.ai/session/305888d3-239e-4a46-bdae-816ed362e97e
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md). First push: 6 December 2026, Wave-1 (hub + 4 spokes + open data + fee audit CLI).
 
 ## Disclaimer
 
@@ -86,4 +175,4 @@ Independent open-source referral verification resource. Not affiliated with FOMO
 
 ## License
 
-Site content and open data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code (Python CLI, stylesheets): MIT.
+Site content and open data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code (Python CLI, stylesheets): MIT. Full texts: LICENSE (CC BY 4.0) and LICENSE-CODE (MIT).

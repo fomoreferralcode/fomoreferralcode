@@ -171,8 +171,8 @@ def main() -> None:
         return
     label = "With CODE10" if not args.no_code else "No code"
     print("Fomo Spot Quote | Chain=%s | Order=$%.2f | %s" % (q["chain"], q["order_usd"], q["band"]))
-    print("Standard Fee: $%.4f -> With CODE10: $%.4f -> %s: $%.4f (saved $%.4f)"
-          % (q["standard_fee_usd"], q["discounted_fee_usd"], label, q["applied_fee_usd"], q["saved_usd"]))
+    print("Standard Fee: $%.4f -> %s: $%.4f (saved $%.4f)"
+          % (q["standard_fee_usd"], label, q["applied_fee_usd"], q["saved_usd"]))
     print("Referrer earns 25%% of the paid fee: $%.4f" % q["referrer_25pct_usd"])
     print("Gas Policy: %s" % q["gas_policy"])
 
