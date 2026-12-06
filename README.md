@@ -67,6 +67,13 @@ The $190 to $211 zone has two honest outcomes. The Help Center does not say whet
 | [Fomo vs Pump.fun App: Fees, $50 Bonus, and CODE10](https://fomoreferralcode.github.io/fomoreferralcode/fomo-vs-pump-fun-app/) | Honest vs page: Pump.fun is cheaper per trade, Fomo wins on majors, chains, gas |
 | [Is Fomo Legit? Evidence, Funding, and Scam Domains](https://fomoreferralcode.github.io/fomoreferralcode/is-fomo-legit/) | Answers the negative reviews with funding, stores, custody, scam domains |
 | [Fomo Referral Code Not Working? 8 Cases and Fixes](https://fomoreferralcode.github.io/fomoreferralcode/fomo-referral-code-not-working/) | Situation table from the 10 November 2026 rule; deposit is not a trade |
+| [Fomo Gas Fees by Chain: Solana $0 vs Ethereum and Base](https://fomoreferralcode.github.io/fomoreferralcode/fomo-gas-fees-by-chain/) | Per-chain gas table: Solana $0 covered, other chains 0.50% plus network fee, Ethereum highest |
+| [Is Fomo Available in Your Country? 18+ and Blocked List](https://fomoreferralcode.github.io/fomoreferralcode/is-fomo-available-in-your-country/) | Three checks: 13 blocked places, perps and token limits, payment methods |
+| [How Much Should Your First Fomo Trade Be? $112, $190, $211](https://fomoreferralcode.github.io/fomoreferralcode/how-much-should-your-first-fomo-trade-be/) | Crossovers recomputed: $112 vs Phantom, $190 rate start, $211 full 0.45% |
+| [Fomo vs Coinbase Wallet: Swap Fees, DEX, and CODE10](https://fomoreferralcode.github.io/fomoreferralcode/fomo-vs-coinbase-wallet/) | Wallet vs wallet: swaps up to 1% against 0.50% to 0.45%, no referral discount verified |
+| [How to Sign Up for Fomo: Apple ID, Google, and CODE10](https://fomoreferralcode.github.io/fomoreferralcode/how-to-sign-up-for-fomo/) | Apple ID or Google, two wallets, no seed phrase, code before first trade |
+| [Fake Fomo Websites: 5 Verified Scam Domains to Avoid](https://fomoreferralcode.github.io/fomoreferralcode/fake-fomo-websites/) | Five verified fake domains, how to spot the next one, what a drainer does |
+| [Fomo vs Moonshot: Fees, $0.99 Minimum, and CODE10](https://fomoreferralcode.github.io/fomoreferralcode/fomo-vs-moonshot/) | Honest vs page: Moonshot 2.5% to $100 and 1% above, Fomo cheaper at every size |
 
 ## Related sites and repos
 
@@ -149,6 +156,13 @@ fomoreferralcode/
 ├── fomo-vs-pump-fun-app/index.html
 ├── is-fomo-legit/index.html
 ├── fomo-referral-code-not-working/index.html
+├── fomo-gas-fees-by-chain/index.html
+├── is-fomo-available-in-your-country/index.html
+├── how-much-should-your-first-fomo-trade-be/index.html
+├── fomo-vs-coinbase-wallet/index.html
+├── how-to-sign-up-for-fomo/index.html
+├── fake-fomo-websites/index.html
+├── fomo-vs-moonshot/index.html
 ├── assets/styles.css
 ├── data/
 │   ├── fomo-fee-schedule-2026.csv
@@ -173,6 +187,17 @@ fomoreferralcode/
 - Fee calculator space: https://huggingface.co/spaces/fomofamily/fomo-fee-calculator
 - npm package: https://www.npmjs.com/package/fomo-fee-calculator-code10
 - Perplexity: Is Fomo legit? - https://www.perplexity.ai/session/305888d3-239e-4a46-bdae-816ed362e97e
+- Fomo Terms of Service, last updated 26 October 2026 - https://fomo.family/terms
+- FomoTraders: Where is Fomo available? - https://fomotraders.app/guides/fomo-countries/
+- Refalder: Is Fomo available in your country? - https://www.refalder.com/is-fomo-app-available-in-my-country
+- DexSheet: Coinbase Wallet review, fees and safety - https://dexsheet.com/coinbase-wallet/
+- CoinBureau: Coinbase Wallet review 2026 - https://coinbureau.com/review/coinbase-wallet-review
+- JomoBench: Fomo vs Moonshot - https://jomobench.com/compare/fomo-vs-moonshot/
+- DexSheet: Moonshot app review - https://dexsheet.com/moonshot/
+- Solana Compass: Moonshot on Solana - https://solanacompass.com/projects/moonshot
+- FomoTraders: How to sign up for Fomo - https://fomotraders.app/guides/how-to-sign-up-for-fomo/
+- FomoApp.io: Fomo vs Phantom - https://fomoapp.io/vs/phantom/
+- FomoTrading: Fomo wallet, deposits and private key export - https://fomotrading.app/fomo-wallet/
 
 ## Changelog
 
