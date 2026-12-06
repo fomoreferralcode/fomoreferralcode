@@ -64,6 +64,9 @@ The $190 to $211 zone has two honest outcomes. The Help Center does not say whet
 | [Can I Add a Fomo Referral Code After Sign-Up? The 0-Trade Window](https://fomoreferralcode.github.io/fomoreferralcode/can-i-add-fomo-referral-code-after-signup/) | The 0-trade window, the support path, the X cashtag lock |
 | [Which Fomo Referral Code Gives the Most? All Valid Codes Give 10%](https://fomoreferralcode.github.io/fomoreferralcode/which-fomo-referral-code-gives-the-most/) | Every valid code gives 10%, with the false claims named |
 | [Fomo Trading Fees: The Honest Table (CODE10: 0.50% to 0.45%)](https://fomoreferralcode.github.io/fomoreferralcode/fomo-trading-fees/) | The full fee table by chain and trade size |
+| [Fomo vs Pump.fun App: Fees, $50 Bonus, and CODE10](https://fomoreferralcode.github.io/fomoreferralcode/fomo-vs-pump-fun-app/) | Honest vs page: Pump.fun is cheaper per trade, Fomo wins on majors, chains, gas |
+| [Is Fomo Legit? Evidence, Funding, and Scam Domains](https://fomoreferralcode.github.io/fomoreferralcode/is-fomo-legit/) | Answers the negative reviews with funding, stores, custody, scam domains |
+| [Fomo Referral Code Not Working? 8 Cases and Fixes](https://fomoreferralcode.github.io/fomoreferralcode/fomo-referral-code-not-working/) | Situation table from the 10 November 2026 rule; deposit is not a trade |
 
 ## Related sites and repos
 
@@ -143,6 +146,9 @@ fomoreferralcode/
 ├── can-i-add-fomo-referral-code-after-signup/index.html
 ├── which-fomo-referral-code-gives-the-most/index.html
 ├── fomo-trading-fees/index.html
+├── fomo-vs-pump-fun-app/index.html
+├── is-fomo-legit/index.html
+├── fomo-referral-code-not-working/index.html
 ├── assets/styles.css
 ├── data/
 │   ├── fomo-fee-schedule-2026.csv
@@ -159,6 +165,9 @@ fomoreferralcode/
 - Fomo Help Center 14436558: Supported blockchains - https://help.fomo.family/en/articles/14436558-supported-chains
 - Fomo Help Center 15453645: Perps trading fees - https://help.fomo.family/en/articles/15453645-perps-trading-fees
 - Fomo Terms, Section 8.3: referral terms, no native cashback - https://fomo.family/terms
+- App Store: fomo - never miss out, FOMO Labs Inc. - https://apps.apple.com/us/app/fomo-never-miss-out/id6741115427
+- JomoBench: Who funded Fomo - https://jomobench.com/ecosystem/investors/
+- Gamma: Pump.fun referral bonus and $50 deposit match (reported) - https://gamma.app/docs/Pumpfun-Referral-Bonus-How-the-Fee-Cut-and-the-50-Deposit-Match-W-pi9k4bggd14uo2f
 - Main site: https://referralcode.site/
 - Hugging Face datasets: https://huggingface.co/fomofamily
 - Fee calculator space: https://huggingface.co/spaces/fomofamily/fomo-fee-calculator
