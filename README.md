@@ -41,7 +41,7 @@ Checked 6 December 2026 against Fomo Help Center articles 15171268, 14436214, 14
 
 ## The fee check
 
-Solana lowest-fee route. The 10% discount only moves the percentage rate, so it changes nothing below $190 and starts to matter at $190 and above.
+Solana lowest-fee route. The 10% discount only moves the percentage rate, so it changes nothing below $190. At exactly $190 the Help Center gives two answers, the $0.95 floor and the 0.50% rate, so with CODE10 the fee is $0.95 or $0.86.
 
 | Trade size | No code | With CODE10 |
 |---|---:|---:|
@@ -156,7 +156,7 @@ fomoreferralcode/
 
 - Fomo Help Center 15171268: How referral codes and fee discounts work - https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work
 - Fomo Help Center 14436214: Trading fees on Fomo - https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo
-- Fomo Help Center 14436558: Supported blockchains - https://help.fomo.family/en/articles/14436558-supported-blockchains
+- Fomo Help Center 14436558: Supported blockchains - https://help.fomo.family/en/articles/14436558-supported-chains
 - Fomo Help Center 15453645: Perps trading fees - https://help.fomo.family/en/articles/15453645-perps-trading-fees
 - Fomo Terms, Section 8.3: referral terms, no native cashback - https://fomo.family/terms
 - Main site: https://referralcode.site/
@@ -175,4 +175,4 @@ Independent open-source referral verification resource. Not affiliated with FOMO
 
 ## License
 
-Site content and open data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code (Python CLI, stylesheets): MIT. Full texts: LICENSE (CC BY 4.0) and LICENSE-CODE (MIT).
+Site content and open data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code (Python CLI, stylesheets): MIT. Full texts: LICENSE (CC BY 4.0) and [LICENSE-CODE](LICENSE-CODE) (MIT).

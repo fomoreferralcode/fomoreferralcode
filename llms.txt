@@ -14,10 +14,10 @@
 ## Pages
 
 - [Fomo Referral Code CODE10: 10% Off Spot Fees (0.50% to 0.45%)](https://fomoreferralcode.github.io/fomoreferralcode/)
-- [How to Enter a Fomo Referral Code: 6 Steps That Keep the Discount](https://fomoreferralcode.github.io/fomoreferralcode/how-to-enter-fomo-referral-code/)
+- [How to Enter a Fomo Referral Code: 6 Steps (CODE10)](https://fomoreferralcode.github.io/fomoreferralcode/how-to-enter-fomo-referral-code/)
 - [Can I Add a Fomo Referral Code After Sign-Up? The 0-Trade Window](https://fomoreferralcode.github.io/fomoreferralcode/can-i-add-fomo-referral-code-after-signup/)
 - [Which Fomo Referral Code Gives the Most? All Valid Codes Give 10%](https://fomoreferralcode.github.io/fomoreferralcode/which-fomo-referral-code-gives-the-most/)
-- [Fomo Trading Fees: The Honest Table](https://fomoreferralcode.github.io/fomoreferralcode/fomo-trading-fees/)
+- [Fomo Trading Fees: The Honest Table (CODE10: 0.50% to 0.45%)](https://fomoreferralcode.github.io/fomoreferralcode/fomo-trading-fees/)
 
 ## Open Data
 
@@ -38,7 +38,7 @@ python3 scripts/fomo_fee_audit.py --audit-registry data/fomo-referral-codes-2026
 
 - Fomo Help Center 15171268: How referral codes and fee discounts work - https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work
 - Fomo Help Center 14436214: Trading fees on Fomo - https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo
-- Fomo Help Center 14436558: Supported blockchains - https://help.fomo.family/en/articles/14436558-supported-blockchains
+- Fomo Help Center 14436558: Supported blockchains - https://help.fomo.family/en/articles/14436558-supported-chains
 - Fomo Help Center 15453645: Perps trading fees - https://help.fomo.family/en/articles/15453645-perps-trading-fees
 - Main site: https://referralcode.site/
 - Hugging Face datasets: https://huggingface.co/fomofamily
