@@ -1,5 +1,11 @@
 # Changelog - fomoreferralcode/fomoreferralcode
 
+## 8 December 2026 - Fomo vs Pump.fun app fee fix (pushed, commit 00ad5be8)
+
+- The vs Pump.fun app page compared Fomo's platform fee alone ($0.95 on a $100 trade) against Pump.fun's platform fee plus the 1.25% pool fee ($1.65), and concluded the ranking reverses on bonding-curve trades. The pool fee is charged by the pool on every trade through it, whatever interface places the trade, so it belongs on both sides: $100 bonding-curve totals are now $2.20 Fomo ($0.95 + $1.25) vs $1.70 Pump.fun no code ($0.45 + $1.25) and $1.65 with code ($0.40 + $1.25). The $0.55 gap is the platform-fee gap only; Pump.fun stays cheaper on those trades.
+- Pump.fun figures are now cited from its own fee schedule (pump.fun/docs/fees, last updated 4 Dec 2026, read 8 Dec 2026): 0.45% no code / 0.40% with code, bonding-curve 1.25% (0.30% creator + 0.95% protocol + 0% LP), PumpSwap tiered 1.25% to 0.30%, graduation 0.015 SOL, Block0 fee, Bridge fee under $1. The "no public Pump.fun fee schedule" line is removed. The 37.5% referrer share stays labelled reported (it does not appear in the Pump.fun terms) and the deposit-match terms stay labelled reported.
+- Verification: 0 error phrases remaining; 0 em dashes introduced; 0 banned phrases; 0 emojis; JSON-LD parses; all relative links resolve; only invite links are fomo.family/r/CODE10. Commit 00ad5be8, live verified 8 December 2026.
+
 ## 8 December 2026 - Registry count sweep 116 to 117 on 22 spoke pages (pushed, commit 73d0cc0f)
 
 - The registry grew 116 to 117 codes when Welcomes was added 8 December 2026. This batch sweeps the remaining 22 spoke pages: every "116" that referred to the registry code count is now 117 (70 occurrences: JSON-LD Dataset description, DataDownload name, footer registry link, and the body mentions on the variants, legit, and which-code pages).
