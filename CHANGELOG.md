@@ -1,5 +1,11 @@
 # Changelog - fomoreferralcode/fomoreferralcode
 
+## 8 December 2026 - Registry count sweep 116 to 117 on 22 spoke pages (pushed, commit 73d0cc0f)
+
+- The registry grew 116 to 117 codes when Welcomes was added 8 December 2026. This batch sweeps the remaining 22 spoke pages: every "116" that referred to the registry code count is now 117 (70 occurrences: JSON-LD Dataset description, DataDownload name, footer registry link, and the body mentions on the variants, legit, and which-code pages).
+- No date-range changes were needed: none of the 22 pages carries a "checked" date range next to the count. The two "116" occurrences in this CHANGELOG are history describing past state and stay as-is.
+- Verification: transform tested on copies first (70 matches, diff showed only 116 to 117 changes); JSON-LD parses on all 22 pages after the edit; 0 em dashes introduced; live files identical to the tested copies. Commit 73d0cc0f, live verified 8 December 2026 (22/22 pages HTTP 200 and byte-identical).
+
 ## 8 December 2026 - Codes-we-checked audit page (pushed, commit baa9183f)
 
 - One new hub page: `/fomo-referral-codes-we-checked/` (~1,639 words, B2-1 method). Audit listicle, a different angle from `/which-fomo-referral-code-gives-the-most/`: an audit table plus one verdict card per code for 8 codes (CODE10, THESES, DEAL, JOIN2026, VIP50, Welcomes, GET100, Coinperpscom). Only CODE10 gets an invite link; every other code is plain text.
