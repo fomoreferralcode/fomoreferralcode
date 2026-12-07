@@ -4,7 +4,7 @@
 Computes no-code vs CODE10 spot fees per Help Center #14436214 (fee bands)
 and #15171268 (10% discount, 0.50% -> 0.45%, code until first trade,
 referrer earns 25% of referred fees). Also runs the $200 three-outcome
-fee-line check and audits the 116-code registry CSV.
+fee-line check and audits the 117-code registry CSV.
 
 Usage:
     python3 scripts/fomo_fee_audit.py 250
@@ -96,7 +96,7 @@ def check_200() -> dict:
 
 
 def audit_registry(path: str) -> dict:
-    """Audit the 116-code registry CSV: counts, CODE10 present, cashback flags."""
+    """Audit the 117-code registry CSV: counts, CODE10 present, cashback flags."""
     with open(path, newline="", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
     codes = [r["code"] for r in rows]
@@ -109,8 +109,8 @@ def audit_registry(path: str) -> dict:
         problems.append("CODE10 missing from registry")
     if len(codes) != len(set(codes)):
         problems.append("duplicate codes in registry")
-    if len(rows) != 116:
-        problems.append("expected 116 codes, found %d" % len(rows))
+    if len(rows) != 117:
+        problems.append("expected 117 codes, found %d" % len(rows))
     return {
         "file": path,
         "total_codes": len(rows),
@@ -249,7 +249,7 @@ def main() -> None:
             print(json.dumps(out, indent=2))
             return
         print("Registry audit: %s" % out["file"])
-        print("Total codes: %d (expected 116)" % out["total_codes"])
+        print("Total codes: %d (expected 117)" % out["total_codes"])
         print("Groups: %s" % json.dumps(out["groups"]))
         print("CODE10 present: %s" % out["code10_present"])
         print("Cashback claims: %s" % ", ".join(out["cashback_claims"]))

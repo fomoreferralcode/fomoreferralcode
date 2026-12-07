@@ -42,7 +42,7 @@
 ## Open Data
 
 - [data/fomo-fee-schedule-2026.csv](https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-fee-schedule-2026.csv) - Fee bands by chain and trade size, the $200 fee-line check, perps.
-- [data/fomo-referral-codes-2026.csv](https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-referral-codes-2026.csv) - 116-code referral code registry with verdicts.
+- [data/fomo-referral-codes-2026.csv](https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-referral-codes-2026.csv) - 117-code referral code registry with verdicts.
 - [data/fomo-quick-answers-2026.json](https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-quick-answers-2026.json) - Quick answers, verified against the Fomo Help Center.
 
 ## Fee Audit CLI
@@ -95,3 +95,4 @@ Independent open-source referral verification resource. Not affiliated with FOMO
 - [Fomo Paper Trading: Does Fomo Have a Demo Mode?](https://fomoreferralcode.github.io/fomoreferralcode/fomo-paper-trading/)
 - [Fomo Referral Code Variants: Same Box, Same 10%](https://fomoreferralcode.github.io/fomoreferralcode/fomo-referral-code-variants/)
 - [Fomo Family Referral Code: Join With CODE10 for 10% Off](https://fomoreferralcode.github.io/fomoreferralcode/fomo-family-referral-code/)
+- [Fomo Referral Codes We Checked: 8 Verdicts](https://fomoreferralcode.github.io/fomoreferralcode/fomo-referral-codes-we-checked/)
