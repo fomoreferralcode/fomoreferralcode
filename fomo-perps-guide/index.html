@@ -66,7 +66,7 @@
         "isPartOf": {
             "@id": "https://fomoreferralcode.github.io/fomoreferralcode/#website"
         },
-        "dateModified": "2026-12-06T21:08:05Z",
+        "dateModified": "2026-12-09T20:06:01Z",
         "speakable": {
             "@type": "SpeakableSpecification",
             "cssSelector": [
@@ -127,7 +127,7 @@
         "description": "Open data: Fomo spot fee bands by chain and trade size, the $200 fee-line check, and a 117-code referral code registry with verdicts.",
         "url": "https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-fee-schedule-2026.csv",
         "license": "https://creativecommons.org/licenses/by/4.0/",
-        "dateModified": "2026-12-06T21:08:05Z",
+        "dateModified": "2026-12-09T20:06:01Z",
         "distribution": [
             {
                 "@type": "DataDownload",
@@ -177,6 +177,14 @@
                 "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "No. Perps are not available to US Persons. If the perps tab does not appear in your app, perps are not open to your account. Check the availability page for your country before you plan around perps."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Does perps history show my fees?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "For positions closed since December 2, 2026, perps history shows PnL including funding and the trading fees. Positions closed before that date show PnL before trading fees, so adding them up comes to more than the change in your perps cash balance. The difference is the fees paid on those trades."
                 }
             }
         ]
@@ -336,6 +344,10 @@
           <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-4">Can I trade perps on Fomo from the United States?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-4"><div class="faq-panel-inner"><p>No. Perps are not available to US Persons. If the perps tab does not appear in your app, perps are not open to your account. Check the availability page for your country before you plan around perps.</p></div></div>
         </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-5">Does perps history show my fees?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
+          <div class="faq-panel" id="faq-panel-5"><div class="faq-panel-inner"><p>For positions closed since December 2, 2026, perps history shows PnL including funding and the trading fees. Positions closed before that date show PnL before trading fees, so adding them up comes to more than the change in your perps cash balance. The difference is the fees paid on those trades.</p></div></div>
+        </div>
       </div>
     </section>
 
@@ -353,7 +365,7 @@
         <li><a href="../how-much-should-your-first-fomo-trade-be/">How much should your first Fomo trade be?</a></li>
         <li><a href="../is-fomo-available-in-your-country/">Is Fomo available in your country?</a></li>
       </ul>
-      <p class="small">Checked 7 December 2026. Fomo figures: Help Center articles 15453645 and 15451940, fetched 7 December 2026. The 1.25% liquidation example is reported by independent guides citing Fomo's leverage articles. Next: <a href="../fomo-vs-gmgn/">Fomo vs GMGN</a> &middot; <a href="../">Hub</a></p>
+      <p class="small">Checked 7 December 2026. Fomo figures: Help Center articles 15453645 and 15451940, fetched 7 December 2026. Perps history note added 10 December 2026 from article 15453645 (updated 7 December 2026). The 1.25% liquidation example is reported by independent guides citing Fomo's leverage articles. Next: <a href="../fomo-vs-gmgn/">Fomo vs GMGN</a> &middot; <a href="../">Hub</a></p>
     </section>
     </main>
 
