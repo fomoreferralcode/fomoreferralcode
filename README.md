@@ -12,7 +12,9 @@ Live site: https://fomoreferralcode.github.io/fomoreferralcode/
 
 Join with CODE10: https://fomo.family/r/CODE10
 
-Checked 6 December 2026 against Fomo Help Center articles 15171268, 14436214, 14436558, and 15453645. Independent open-source referral verification resource. Not affiliated with FOMO Labs, Inc.
+Fee facts checked 6 December 2026 against Fomo Help Center articles 15171268, 14436214, 14436558, and 15453645; the code registry below was checked 1 to 8 December 2026. This README was last updated on 16 December 2026.
+
+Disclosure: the owner of CODE10 earns 25% of the spot trading fees paid by referred users, paid by Fomo out of that fee, not added on top. Referral rewards also count perps activity; Fomo has not published the perps reward rate, so 25% is the spot rate only. An invitee discount on perps fees is not documented. Independent guide, not affiliated with FOMO Labs, Inc. Trading can lose money; this is not financial advice.
 
 ## Contents
 
@@ -36,8 +38,8 @@ Checked 6 December 2026 against Fomo Help Center articles 15171268, 14436214, 14
 - **How to enter:** Paste the code on the "Enter referral code" screen before tapping "Finish setup", before the first trade.
 - **Can I add a code after sign-up?** Yes, but only before the first trade and only if no referrer is recorded yet. Ask in-app support (Portfolio, gear icon, Help and Support, Contact support). After the first trade, the referrer is locked and cannot be changed.
 - **Which code gives the most?** Every valid code gives the same 10%. GET100 (100%) and TRADINGFEE (50%) are false. Fomo pays no cashback itself (Terms 8.3). DEAL 17.5% and JOIN2026 15% are promises by the code owners, paid by them if paid at all, outside the app.
-- **What does the referrer earn?** 25% of the fee the referred trader pays, paid by Fomo out of its own fee, not added to the trade. On a $250 trade with CODE10 the fee is $1.13 and the referrer share is $0.28.
-- **Gas and perps:** Gas, priority fees, and first SPL token rent are covered on Solana only. Perps taker fees are about 0.095% per leg, about $1.90 per $1,000 round trip. No referral discount on perps has been verified.
+- **What does the referrer earn?** 25% of the spot fee the referred trader pays, paid by Fomo out of its own fee, not added to the trade. Referral rewards also count perps activity, at a rate Fomo has not published; 25% is the spot rate only. On a $250 trade with CODE10 the fee is $1.13 and the referrer share is $0.28.
+- **Gas and perps:** Gas, priority fees, and first SPL token rent are covered on Solana only. Perps taker fees are about 0.095% per leg, about $1.90 per $1,000 round trip. No referral discount on perps has been verified for the person who signs up.
 
 ## The fee check
 
@@ -77,6 +79,7 @@ The $190 to $211 zone has two honest outcomes. The Help Center does not say whet
 | [How to Deposit on Fomo: Methods, Limits, and Timing](https://fomoreferralcode.github.io/fomoreferralcode/fomo-deposit/) | Five methods from Help Center 14430450, Apple Pay $5 minimum and no Fomo fee, debit and bank timing, crypto networks and minimums |
 | [Fomo Perps Guide: Fees, Leverage, Liquidation](https://fomoreferralcode.github.io/fomoreferralcode/fomo-perps-guide/) | Perps fees, leverage, and liquidation from Help Center 15453645 and 15451940; no referral discount documented on perps |
 | [Fomo vs GMGN: Fees, Copy Trading, and Keys](https://fomoreferralcode.github.io/fomoreferralcode/fomo-vs-gmgn/) | GMGN 1% flat against Fomo 0.50% to 0.45%, crossover $95, copy trading and key export compared honestly |
+| [Fomo vs Axiom: Fees, the 20% Claim, and CODE10](https://fomoreferralcode.github.io/fomoreferralcode/fomo-vs-axiom/) | Axiom 10% off its 1% fee is 0.90%, not 20% off; Fomo 0.50% to 0.45% with CODE10 compared honestly |
 | [How to Trade Memecoins on Fomo: Fees and CODE10](https://fomoreferralcode.github.io/fomoreferralcode/fomo-memecoin-trading/) | Memecoin trading on Fomo: fee table by size, risks stated plainly, no profit promises |
 | [Fomo Age Requirement: 18+, Blocked Places, and Perps](https://fomoreferralcode.github.io/fomoreferralcode/fomo-age-requirement/) | Age gates from Terms section 1: 18 plus legal age of majority, 13 blocked places including Syria |
 | [Fomo Paper Trading: Does Fomo Have a Demo Mode?](https://fomoreferralcode.github.io/fomoreferralcode/fomo-paper-trading/) | Paper trading debunk: no demo mode, verified against the Help Center and the Fomo site |
@@ -88,13 +91,17 @@ The $190 to $211 zone has two honest outcomes. The Help Center does not say whet
 
 | Site or repo | Role |
 |---|---|
-| [referralcode.site](https://referralcode.site/) | Main site. 82 pages on the Fomo referral code, fees, safety, and comparisons. This hub is its open-data mirror. |
+| [Start page](https://fomoreferralcode.github.io/) | Map of the three guides on this host: referral code, Fomo Family, and the Fomo app. |
+| [referralcode.site](https://referralcode.site/) | Main site. 86 pages on the Fomo referral code, fees, safety, and comparisons. This hub is its open-data mirror. |
 | [Fomo Family guide](https://fomoreferralcode.github.io/fomofamily/) ([repo](https://github.com/fomoreferralcode/fomofamily)) | Branded front door for the "Fomo Family" phrase: what it is, how to join, the referral program, clans. |
 | [Fomo App guide](https://fomoreferralcode.github.io/fomoapp/) ([repo](https://github.com/fomoreferralcode/fomoapp)) | App-first front door: download, how to use the app, how to trade, the APK debunk. |
 | [Hugging Face datasets](https://huggingface.co/fomofamily) | Open datasets behind the fee and registry numbers. |
 | [Fee calculator space](https://huggingface.co/spaces/fomofamily/fomo-fee-calculator) | Interactive fee calculator. |
 | [npm package](https://www.npmjs.com/package/fomo-fee-calculator-code10) | Fee calculator as an npm package. |
 | [Perplexity: Is Fomo legit?](https://www.perplexity.ai/session/305888d3-239e-4a46-bdae-816ed362e97e) | Legitimacy thread, sourced from the main site. |
+| [Threads @fomoreferralcode](https://www.threads.com/@fomoreferralcode) | Short CODE10 fee checks and code answers. |
+| [Instagram @fomoreferralcode](https://www.instagram.com/fomoreferralcode/) | CODE10 fee cards and carousels. Not Fomo's official account. |
+| [Podcast: Fomo Referral Code CODE10](https://open.spotify.com/show/7MklHoM6JKxGmZm3PFTEMN) | Audio episodes on the code, fees, and safety checks. |
 
 Site files: [sitemap.xml](https://fomoreferralcode.github.io/fomoreferralcode/sitemap.xml) | [feed.xml](https://fomoreferralcode.github.io/fomoreferralcode/feed.xml) | [llms.txt](https://fomoreferralcode.github.io/fomoreferralcode/llms.txt) | [robots.txt](https://fomoreferralcode.github.io/fomoreferralcode/robots.txt)
 
@@ -102,7 +109,7 @@ Site files: [sitemap.xml](https://fomoreferralcode.github.io/fomoreferralcode/si
 
 - Not a download guide. App download and trade guides belong to the `fomoapp` repo.
 - Not the Fomo Family guide. The branded front door belongs to the `fomofamily` repo.
-- Not a promise of earnings. The referral program pays the referrer 25% of the referred fee, but this hub states the rate, not a result.
+- Not a promise of earnings. The referral program pays the referrer 25% of the referred spot fee (perps rewards also count, rate unpublished), but this hub states the rate, not a result.
 - Not a review. This hub does not score the app, does not name tokens, and gives no trading strategy.
 - Not affiliated with FOMO Labs, Inc. This is an independent open-source referral verification resource.
 
@@ -181,6 +188,9 @@ fomoreferralcode/
 ├── fomo-referral-code-variants/index.html
 ├── fomo-family-referral-code/index.html
 ├── fomo-referral-codes-we-checked/index.html
+├── fomo-vs-axiom/index.html
+├── assets/favicon.png
+├── assets/og-image.png
 ├── assets/styles.css
 ├── data/
 │   ├── fomo-fee-schedule-2026.csv
@@ -219,7 +229,7 @@ fomoreferralcode/
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md). First push: 6 December 2026, Wave-1 (hub + 4 spokes + open data + fee audit CLI).
+See [CHANGELOG.md](CHANGELOG.md). This guide was first published on 6 December 2026.
 
 ## Disclaimer
 

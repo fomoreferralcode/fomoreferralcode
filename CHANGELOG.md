@@ -1,99 +1,46 @@
-# Changelog - fomoreferralcode/fomoreferralcode
+# Changelog
 
-## 8 December 2026 - Fomo vs Pump.fun app fee fix (pushed, commit 00ad5be8)
+Notable changes to this guide, newest first. Dates are the day the change
+was published.
 
-- The vs Pump.fun app page compared Fomo's platform fee alone ($0.95 on a $100 trade) against Pump.fun's platform fee plus the 1.25% pool fee ($1.65), and concluded the ranking reverses on bonding-curve trades. The pool fee is charged by the pool on every trade through it, whatever interface places the trade, so it belongs on both sides: $100 bonding-curve totals are now $2.20 Fomo ($0.95 + $1.25) vs $1.70 Pump.fun no code ($0.45 + $1.25) and $1.65 with code ($0.40 + $1.25). The $0.55 gap is the platform-fee gap only; Pump.fun stays cheaper on those trades.
-- Pump.fun figures are now cited from its own fee schedule (pump.fun/docs/fees, last updated 4 Dec 2026, read 8 Dec 2026): 0.45% no code / 0.40% with code, bonding-curve 1.25% (0.30% creator + 0.95% protocol + 0% LP), PumpSwap tiered 1.25% to 0.30%, graduation 0.015 SOL, Block0 fee, Bridge fee under $1. The "no public Pump.fun fee schedule" line is removed. The 37.5% referrer share stays labelled reported (it does not appear in the Pump.fun terms) and the deposit-match terms stay labelled reported.
-- Verification: 0 error phrases remaining; 0 em dashes introduced; 0 banned phrases; 0 emojis; JSON-LD parses; all relative links resolve; only invite links are fomo.family/r/CODE10. Commit 00ad5be8, live verified 8 December 2026.
+## 16 December 2026
 
-## 8 December 2026 - Registry count sweep 116 to 117 on 22 spoke pages (pushed, commit 73d0cc0f)
+- README refreshed: disclosure wording, related sites, page table, and
+  file map brought up to date, including the Fomo vs Axiom page.
+- Sitemap trimmed to the pages this guide most wants indexed. Every page
+  stays live and linked from the guide.
 
-- The registry grew 116 to 117 codes when Welcomes was added 8 December 2026. This batch sweeps the remaining 22 spoke pages: every "116" that referred to the registry code count is now 117 (70 occurrences: JSON-LD Dataset description, DataDownload name, footer registry link, and the body mentions on the variants, legit, and which-code pages).
-- No date-range changes were needed: none of the 22 pages carries a "checked" date range next to the count. The two "116" occurrences in this CHANGELOG are history describing past state and stay as-is.
-- Verification: transform tested on copies first (70 matches, diff showed only 116 to 117 changes); JSON-LD parses on all 22 pages after the edit; 0 em dashes introduced; live files identical to the tested copies. Commit 73d0cc0f, live verified 8 December 2026 (22/22 pages HTTP 200 and byte-identical).
+## 11 December 2026
 
-## 8 December 2026 - Codes-we-checked audit page (pushed, commit baa9183f)
+- New page: Fomo vs Axiom, including why a 10% discount on a 1% fee is
+  0.90%, not 20% off.
 
-- One new hub page: `/fomo-referral-codes-we-checked/` (~1,639 words, B2-1 method). Audit listicle, a different angle from `/which-fomo-referral-code-gives-the-most/`: an audit table plus one verdict card per code for 8 codes (CODE10, THESES, DEAL, JOIN2026, VIP50, Welcomes, GET100, Coinperpscom). Only CODE10 gets an invite link; every other code is plain text.
-- All 8 claims re-checked 8 December 2026: Help Center 15171268 (10% rule) and 15170883 (no seed phrase) read live; THESES homepage and /fomo-referral-code/ read live (126 referred shown in its own Rewards screenshot); DEAL cashback page live again at 17.5% with $371.25 net per $100,000, log page still HTTP 404; Welcomes read live with 4 defects (0.45% without the 0.50% standard, "roughly 10%", missing support-attach path, custody contradiction); GET100 title still 100% vs 10% in its own body plus a seed-phrase instruction Fomo contradicts; Coinperpscom 10% honest. JOIN2026 and VIP50 sites did not answer, so their claims are confirmed from the search index with crawl dates stated on the page.
-- Verification: 0 em dashes, 0 emoji, 0 banned phrases; 9-node JSON-LD parses; 0 genuine shared sentences over 80 characters with sibling pages (only template chrome: code note, QR note, inline script); all relative links resolve in staging; sitemap updated (23 to 24 URLs). Hub index links the new page once; llms.txt, feed.xml, and README updated. Registry grew 116 to 117 codes with the Welcomes row (checked 8 December 2026); the fee audit CLI expected count updated to 117 and `--audit-registry` passes. Commit baa9183f, live verified 8 December 2026.
+## 8 December 2026
 
-## 7 December 2026 - Wave-3 hub (deposit, perps guide, vs GMGN, memecoin trading, age requirement, paper trading, referral code variants, Fomo Family referral code)
+- New page: Fomo referral codes we checked, with one verdict per code for
+  eight codes checked that day. Only CODE10 gets an invite link.
+- The code registry grew from 116 to 117 codes.
+- Fomo vs Pump.fun fee comparison corrected: the 1.25% pool fee now sits
+  on both sides of the bonding-curve comparison, and Pump.fun figures are
+  cited from its own fee schedule.
 
-- Eight new hub pages, one push: `/fomo-deposit/` (~1,875 words), `/fomo-perps-guide/` (~1,988 words), `/fomo-vs-gmgn/` (~1,992 words), `/fomo-memecoin-trading/` (~1,790 words), `/fomo-age-requirement/` (~1,731 words), `/fomo-paper-trading/` (~1,390 words), `/fomo-referral-code-variants/` (~1,754 words), `/fomo-family-referral-code/` (~1,660 words). Word counts use the B2-1 method (page text without nav, footer, and code-card chrome). All eight open with a table, not the generic steps card, and each carries one contextual link to a sibling repo.
-- Deposit follows Help Center 14430450 (fetched 7 December 2026): Crypto, Apple Pay, Debit, Bank Account, Exchanges and apps, with web app Deposit as crypto only. Apple Pay minimum $5 and no Fomo fee of its own verified in Help Center 18030364 (fetched 7 December 2026). Debit timing and bank 1-3 business day settlement from Help Center 14434379 and 17983904. Where the Help Center states no timing or fee, the page says so instead of guessing.
-- Perps guide follows Help Center 15453645 (fetched 7 December 2026, linked in Sources): Fomo charges up to 0.05% per trade, Hyperliquid tier 0 taker 0.045% and maker 0.015%, combined taker about $0.95 per $1,000 leg. Minimums 5 USDC in, 2 USDC out, 15 USDC position. Leverage 40x BTC, 25x ETH, 20x SOL from Help Center 15451940. The page states explicitly that no referral discount on perps is documented, and never claims Fomo is cheaper than competitors on perps. The 1.25% liquidation example at 40x BTC is labelled reported.
-- Vs GMGN is honest about the fee gap: GMGN 1% flat against Fomo 0.50% to 0.45% with CODE10, crossover $95 with the arithmetic shown. GMGN copy trading is Solana only with a 10-task cap, and private key export is banned. GMGN wins on its copy-trading tooling; Fomo wins on fee, chains, and Solana gas.
-- Memecoin trading is a bait page that points at the money pages and the invite link: fee table by size, risks stated plainly, no profit promises.
-- Age requirement reads Terms section 1 (last updated 26 October 2026): 18 plus the legal age of majority where you live, 13 blocked places including Syria, perps closed to US persons, token limits in four countries. The Terms do not name Russia or Belarus in the sanctions catch-all, and the page says so rather than guessing.
-- Paper trading is a debunk: Fomo has no paper trading or demo mode, verified from the Help Center collections, the Fomo site, and independent search on 7 December 2026. The substitute is a small real trade plus the $200 fee-line check.
-- Referral code variants debunks the keywords: referral, invite, promo, sign-up, and discount code are the same field in the app and the same 10%. Fomo Family referral code builds the page the old Wave-3 ghost promise pointed at: the community name, clans (more than 150 by early September 2026, secondary sources), the 25% referrer share, and how to join with CODE10. It is written from the hub angle, not a copy of any fomofamily repo page.
-- All eight pages: 9-node JSON-LD graph, meta descriptions 150-158 characters, titles 42-55 characters, 1 H1, no skipped headings, dateModified set to the real edit time 2026-12-06T21:13:24Z. Sitemap (15 to 23 URLs), llms.txt, feed, README, and CHANGELOG updated. Hub index links all eight new pages.
-- Verification: 0 em dashes, 0 emoji, 0 banned phrases in staging; JSON-LD parses on all eight pages; `scripts/fomo_fee_audit.py --check-fees` 17 rows PASS; fee-table numbers cross-checked against the audit CLI and the fee CSV (deposit $25/$100/$190/$250/$1,000, perps $1,000 leg arithmetic, GMGN 1% flat, $211 $1.06 no-code); one identical sentence over 80 characters shared by the variants and family-code drafts was rewritten before the push; the two remaining identical long sentences on new pages are template chrome (QR note, code note) present on all hub pages by design. Pre-existing identical long sentences among older pages (hub index with the fees and how-to-enter pages, family index with family spokes) were not touched in this batch.
+## 7 December 2026
 
-## 6 December 2026 - Fase 5 (C-2 + E-1 + E-2 + E-3 + C-3)
+- Eight new pages: deposit, perps guide, Fomo vs GMGN, memecoin trading,
+  age requirement, paper trading, referral code variants, and the Fomo
+  Family referral code.
 
-- C-2 JSON-LD: the hub already carries the 9-node graph (Organization, WebSite, WebPage, BreadcrumbList, SoftwareApplication, WebApplication, Offer, Dataset, FAQPage) on all 15 pages, so no graph change was needed here. Dataset rule decided in this batch and applied identically in all three repos: the Dataset node stays on every content page, because it describes the open fee data each page cites, not only the index.
-- E-1 mesh: how-to-enter now links to the app how-to-use guide, and the fees page now links to the app download guide. Every hub spoke now links to at least one sibling-repo page in its body (how-to-enter 0 to 1, fees 1 to 2, which-code already 1 to the family referral program).
-- E-2 de-duplication: the hub is the canonical side, so no hub sentence was rewritten; the family and app sides were rewritten instead. Identical sentences over 80 characters between the hub and the other repos fall from 20 (hub-family) and 7 (hub-app) to 0 on all pages, and 0 on the index pages too.
-- E-3 hero differentiation: the fees page now opens with the fee table followed by the calculator (card and script copied verbatim from the hub index, with the two relative links retargeted to ../data/ and ../scripts/; zone logic kept, $190 shows $0.86 or $0.95 and $200 shows $0.90 or $0.95). The which-code page now opens with the comparison table before the answer section. Swap test: swapping the fees and which-code H1s reads wrong in both directions.
-- C-3 hygiene: the self-canonical is removed from 404.html in all three repos (a noindex page gains nothing from a self-canonical, and a canonical to home would send a wrong duplicate signal). The midnight dateModified stamps on the three touched pages are set to the real edit time 2026-12-06T17:13:04Z; untouched pages keep their stamps. Feed: the five old items said "Sat, 06 Dec 2026" although 6 December 2026 is a Sunday, corrected to "Sun", and lastBuildDate is updated.
-- Verification: 0 em dashes, 0 emoji, 0 banned phrases in staging; JSON-LD parses on all 15 pages; `scripts/fomo_fee_audit.py --check-fees` 17 rows PASS; the fees-page calculator math tested in node against the fee CSV ($4, $25, $100, $190, $200, $211, $250, $1,000, plus bad input); `node --check` passes on the fees-page script.
+## 6 December 2026
 
-## 6 December 2026 - B2-2 + B2-4 (gas by chain, availability, first trade size, vs Coinbase Wallet, sign up, fake websites, vs Moonshot)
-
-- Seven new hub pages, one push: `/fomo-gas-fees-by-chain/` (~2,038 words), `/is-fomo-available-in-your-country/` (~1,877 words), `/how-much-should-your-first-fomo-trade-be/` (~1,687 words), `/fomo-vs-coinbase-wallet/` (~1,920 words), `/how-to-sign-up-for-fomo/` (~1,739 words), `/fake-fomo-websites/` (~1,696 words), `/fomo-vs-moonshot/` (~1,761 words). Word counts use the B2-1 method (page text without nav, footer, and code-card chrome). All seven open with a table or a checklist, not the generic steps card, and each carries one contextual link to a sibling repo.
-- Gas by chain is a per-chain table from Help Center 14436214 (updated 9 November 2026, fetched 6 December 2026): Solana $0 gas, priority fees, and token rent covered by Fomo; the other seven chains 0.50% plus a network fee paid by the trader; Ethereum the most expensive, applying to sells too. Sell minimums (2 USDC, 5 USDC on Ethereum) are labelled reported, from a secondary guide checked 2 December 2026, not a Help Center quote.
-- Availability reads Terms section 1 fresh (last updated 26 October 2026): 13 named places including Syria, which older 12-place guides miss. Perps closed to US persons, tokenized assets closed to US persons and residents of Canada, the United Kingdom, and Switzerland, 18+ rule, VPN circumvention a material breach. Russia is left open in the Terms and this page says so rather than guessing.
-- First trade size recomputes both crossovers in full: 0.95 / 0.0085 = 111.76 (Phantom cheaper below $112, Fomo wins above) and 0.95 / 0.0045 = 211.11 (full 0.45% rate above $211). The $190 to $211 zone keeps two honest outcomes. Phantom 0.85% is labelled reported. Apple Pay $5, sell 2 USDC reported, perps 15 USDC minimum position.
-- Vs Coinbase Wallet compares the wallet, not the exchange: swaps up to 1% with no published default rate, plus aggregator and network fees, against 0.50% to 0.45% with CODE10 on a published schedule. The loyalty rebate (15-50% back, $5,000+ 30-day volume, terms 5 October 2026) is stated and still leaves the effective fee above 0.45%. Solana swaps reported disabled. No Coinbase Wallet referral discount could be verified on 6 December 2026, and the page says so.
-- Sign up follows Help Center 14430434 (updated 9 November 2026) and 15171268: Apple ID or Google only, two wallets, no seed phrase, code until first trade. No time claim about signup and no claim about verification length, per the audit removals.
-- Fake websites lists only the five verified domains (fomo.gd, web-fomo.com, claim-fomo.family, fomoo.family, fomoappfamily.com) and adds no new domain. Fomo has no token, no points, no airdrop, so any site offering one is not Fomo.
-- Vs Moonshot is honest about the fee gap at every size: 2.5% to $100 with a $0.99 minimum and 1% above, against 0.50% to 0.45% with CODE10. Moonshot figures are labelled reported from its help centre as read by JomoBench (10 November 2026) and DexSheet (checked 4 December 2026); no direct Moonshot fee page could be cited. Moonshot wins on its referral bonus (up to $100 sponsor memecoins, 90% chance of $3, iOS only, KYC/AML) and its Create launcher.
-- All seven pages: 9-node JSON-LD graph, meta descriptions 152-158 characters, titles 49-58 characters, 1 H1, no skipped headings, dateModified set to the real edit time. Sitemap, llms.txt, feed, README, and CHANGELOG updated. Hub index links all seven new pages.
-- Verification: 0 em dashes, 0 emoji, 0 banned phrases in staging; `scripts/fomo_fee_audit.py --check-fees` PASS; fee-table numbers cross-checked against the audit CLI; D2-7 copywriting pattern scan clean on all seven drafts.
-
-## 6 December 2026 - B2-1 (vs Pump.fun app, is-fomo-legit, referral code not working)
-
-- Three new hub pages, one push: `/fomo-vs-pump-fun-app/` (~1,925 words), `/is-fomo-legit/` (~1,986 words), `/fomo-referral-code-not-working/` (~1,478 words). All three open with a table, not the generic steps card, and each carries one contextual link to a sibling repo (vs to the app trade guide, legit to the app download guide, not-working to the app how-to-use guide).
-- Vs Pump.fun app is honest about losing the platform-fee column: Pump.fun app 0.45% to 0.40% with a code beats Fomo 0.50% to 0.45% with CODE10 at every size in the $25/$100/$250/$1,000 table. Fomo wins on major tokens (0.05%), 8 chains on one balance, and zero Solana gas. Pump.fun figures are labelled reported, not from a Pump.fun fee page: no public Pump.fun fee schedule could be cited on 6 December 2026. The $50 deposit match is stated with its conditions (first in-app fiat purchase, trades on 5 separate days within 10 days, paid in instalments).
-- Is Fomo legit answers the brokerlistings "We don't recommend making a deposit" verdict and the wealthreviewreport 1.0/5 score with funding ($2M pre-seed Feb 2025, $17M Series A Benchmark 6 Nov 2025, $75M Series B Index Ventures 22 Jun 2026, $94M total; $550M valuation reported by Fortune, not announced by the company), store ratings (App Store 4.8 from about 29,000 ratings, version 1.108.4; Google Play 4.6, 1M+ downloads, updated 30 Nov 2026), Privy self-custody (sharded keys, no seed phrase, exportable, export not guaranteed by the terms), and the verified scam-domain list (fomo.gd, web-fomo.com, claim-fomo.family, fomoo.family, fomoappfamily.com). Written from the hub angle (registry, fee, code), not a copy of the referralcode.site page.
-- Referral code not working is a situation table from Help Center 15171268 (updated 10 November 2026, fetched 6 December 2026): deposit is not a trade, so the window stays open; first trade closes it; a recorded referrer cannot be changed; an X Solana token-link signup records a referrer at signup; a different login is a different account; an old username kills the old code; a $0.95 fee on a $100 trade can be correct. Support path (Portfolio, gear, Help and Support, Contact support) quoted from the article.
-- All three pages: 9-node JSON-LD graph, meta descriptions 153-155 characters, titles 49-50 characters, 1 H1, no skipped headings, dateModified set to the real edit time. Sitemap, llms.txt, feed, README, and CHANGELOG updated. Hub index links the three new pages; how-to-enter and which-code link the not-working page.
-- Verification: 0 em dashes, 0 emoji, 0 banned phrases in staging; `scripts/fomo_fee_audit.py --check-fees` PASS; fee-table numbers cross-checked against the audit CLI; D2-7 copywriting pattern scan clean on all three drafts.
-
-## 6 December 2026 - D2 trust + consistency (calculator zone, copy error, footer touch, unsourced claims, check-fees, ghost promises)
-
-- Calculator now shows both honest outcomes in the $190-$211 zone ($190: $0.86 or $0.95; $200: $0.90 or $0.95) with the zone note from the CLI, and hides the note on error. Empty state now says why it is empty: "No trade size entered yet. Enter a trade size above 0."
-- Copy failure is no longer silent: when clipboard.writeText and the execCommand fallback both fail, the code card shows "Copy failed, long-press the code" (all 5 pages).
-- Footer links now have 0.625rem vertical padding (about 40px touch target). Nav blur keeps a one-line purpose comment in styles.css.
-- Code-card dialect unified to the family style: struck-through 0.50% and bold 0.45% (all 5 pages).
-- Removed the unsourced "There is no lengthy verification at sign-up." claim from the how-to-enter page; the Apple ID / Google sign-in fact stays.
-- scripts/fomo_fee_audit.py gains --check-fees, ported from the app checker: it validates every fee-table row in index.html, fomo-trading-fees, and README.md against the fee bands (17 rows, PASS; fails on a deliberately wrong $250 row).
-
-## 6 December 2026 - Fase A (audit fixes: $190 two outcomes, code entry, registry, CLI)
-
-- $190 now shows two honest outcomes everywhere: hub index table $0.95 or $0.86 (saved $0.00 or $0.09), fees page tier row kept with a boundary note, README prosa rewritten to the two-outcome wording. The "starts to matter at $190" prosa is gone from the index and the README.
-- Fee-band boundary fixed to "$5 to under $47.50" in the index, the how-to-enter page, the fees page (table and JSON-LD/FAQ), and the which-code page, matching the CSV bands 5 to 47.49 / 47.50 to 189.99.
-- Code-entry narrative aligned to Help Center 15171268 in the how-to-enter page (steps, web vs mobile, JSON-LD, FAQ), the hub index steps, and the quick-answers JSON: the mobile app asks at login, paste CODE10 there; a code from the web invite link applies on its own after login; a code only until the first trade; support path for 0 trades and no referrer; a recorded referrer cannot be removed or changed.
-- After-signup page: removed "quoted word for word" and "word for word" (the decision table is a paraphrase, not a quote). The verbatim quote stays as it is.
-- Which-code page: added Fomo Terms, Section 8.3 to Sources for the cashback claim.
-- Fee schedule CSV: $250 referrer share corrected 0.2825 to 0.28125 USDC; added two $190 fee-line-check rows (percentage rate $0.86, fixed floor $0.95).
-- Registry: zeeaio source returns 410 Gone; verdict now says so honestly (checked 6 Dec 2026), row kept, no replacement source invented. Trenchfees and fomoappreferral sources confirmed live via search index; their rows unchanged.
-- Fee audit CLI: orders from 190 to 211 USDC on Solana now print a note that the zone is unanswered by the Help Center (floor $0.95 vs percentage rate); numbers unchanged.
-- SEO hygiene: hub index og:description trimmed from 165 to 156 characters; llms.txt page link texts now match the page titles exactly; og:locale en_US and og:updated_time added to all 4 spokes (and og:locale to the index); Help Center slug supported-blockchains updated to supported-chains in HTML, llms.txt, README, and quick-answers JSON; README now links LICENSE-CODE.
-
-## 6 December 2026 - Hub fix round 1 (README, LICENSE, sibling links, hygiene)
-
-- README rewritten from the 89-line Wave-1 version: fee table with the $190 to $211 zone, "What this hub is not", related sites and repos (including both sibling repos), linked open data, verify and contribute steps, file map with CHANGELOG, LICENSE, and the GSC verification file. 0 em dashes.
-- LICENSE added: CC BY 4.0 full text for site content and open data. LICENSE-CODE added: MIT for code (Python CLI, stylesheets). The README license claims now have the files behind them.
-- Hub index now links to both sibling repos (Fomo Family guide, Fomo App guide), to the Hugging Face is-fomo-legit dataset (HF #34), and to the full podcast episode list (episodes 1, 2, 4, 5, 6, 7) plus the podcast RSS feed.
-- Sibling links added to spokes: fees page to the Fomo app trade guide, the gas-fees dataset (HF #35), and the Perplexity fees session (P23); which-code page to the Fomo Family referral program; after-signup page to how to join Fomo Family.
-- Hygiene: meta descriptions on all 5 pages trimmed below 160 characters; hub index JOIN2026 row updated (first round stayed unpaid, payouts rescheduled to January 2027); feed title for the how-to-enter page now matches the page title; sitemap now lists 5 pages only (the 2 CSV entries removed, matching the Wave-1 plan and the two sibling repos); 11 em dashes removed from llms.txt; fee audit CLI output fixed (the duplicated "With CODE10" segment in the Standard Fee line).
-
-## 6 December 2026 - Wave-1 (first push)
-
-- Hub `/` (Fomo Referral Code CODE10: 10% Off Spot Fees) + 4 spokes: `/how-to-enter-fomo-referral-code/`, `/can-i-add-fomo-referral-code-after-signup/`, `/which-fomo-referral-code-gives-the-most/`, `/fomo-trading-fees/`.
-- Open data: fee schedule CSV, 116-code referral code registry CSV (checked 1 December 2026), quick answers JSON, and the `scripts/fomo_fee_audit.py` fee audit CLI.
-- Meta: robots.txt, sitemap.xml (7 URLs, lastmod 2026-12-06), llms.txt, feed.xml (5 items), 404.html.
-- All facts checked 6 December 2026 against Fomo Help Center articles 15171268, 14436214, 14436558, and 15453645.
+- First published: the hub page plus how to enter a code, adding a code
+  after sign-up, which code gives the most, and the trading fees table.
+- Seven more pages the same day: gas fees by chain, country availability,
+  first trade size, Fomo vs Coinbase Wallet, how to sign up, fake Fomo
+  websites, and Fomo vs Moonshot.
+- Three more pages: Fomo vs Pump.fun app, is Fomo legit, and referral
+  code not working.
+- Open data published: fee schedule CSV, referral code registry CSV, and
+  quick answers JSON, plus a Python fee audit CLI.
+- Fee tables state both honest outcomes in the $190 to $211 zone, where
+  the Help Center gives two answers.
+- Content licensed CC BY 4.0; code licensed MIT.
