@@ -38,13 +38,13 @@
   </url>
   <url>
     <loc>https://fomoreferralcode.github.io/fomoreferralcode/fake-fomo-websites/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://fomoreferralcode.github.io/fomoreferralcode/is-fomo-legit/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -57,6 +57,12 @@
   <url>
     <loc>https://fomoreferralcode.github.io/fomoreferralcode/fomo-family-referral-code/</loc>
     <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fomoreferralcode.github.io/fomoreferralcode/fomo-gas-fees-by-chain/</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
