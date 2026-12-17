@@ -55,7 +55,7 @@ Solana lowest-fee route. The 10% discount only moves the percentage rate, so it 
 | $250 | $1.25 | $1.13 |
 | $1,000 | $5.00 | $4.50 |
 
-The $190 to $211 zone has two honest outcomes. The Help Center does not say whether the percentage rate or the $0.95 floor applies there (0.95 / 0.0045 = 211.11). At $200, $0.90 means the code is active and the rate applied, $0.95 means the code is active and the floor applied, and $1.00 means the code is not active. Run `python3 scripts/fomo_fee_audit.py --check-200` to see the same check.
+The $190 to $211 zone has two honest outcomes. The Help Center does not say whether the percentage rate or the $0.95 floor applies there (0.95 / 0.0045 = 211.11). At $200, the preview sits in the overlap zone and is not decisive by itself. Use $250: $1.13 with CODE10, $1.25 without it. Run `python3 scripts/fomo_fee_audit.py --check-250` to see the same check.
 
 ## Pages
 
@@ -117,7 +117,7 @@ Site files: [sitemap.xml](https://fomoreferralcode.github.io/fomoreferralcode/si
 
 | File | What it holds |
 |---|---|
-| [data/fomo-fee-schedule-2026.csv](https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-fee-schedule-2026.csv) | Fee bands by chain and trade size, the $200 fee-line check, perps. CC BY 4.0. |
+| [data/fomo-fee-schedule-2026.csv](https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-fee-schedule-2026.csv) | Fee bands by chain and trade size, the $250 decisive fee-line check ($1.13 with CODE10, $1.25 without it; $190-$211 is an overlap zone), perps. CC BY 4.0. |
 | [data/fomo-referral-codes-2026.csv](https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-referral-codes-2026.csv) | 117-code referral code registry with verdicts, checked 1 to 8 December 2026. Sourced from the referralcode.site registry. CC BY 4.0. |
 | [data/fomo-quick-answers-2026.json](https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-quick-answers-2026.json) | Quick answers, verified against the Fomo Help Center. CC BY 4.0. |
 
@@ -128,7 +128,7 @@ Python 3, standard library only, no install step.
 ```bash
 python3 scripts/fomo_fee_audit.py 250
 python3 scripts/fomo_fee_audit.py 250 --chain base --json
-python3 scripts/fomo_fee_audit.py --check-200
+python3 scripts/fomo_fee_audit.py --check-250
 python3 scripts/fomo_fee_audit.py --audit-registry data/fomo-referral-codes-2026.csv
 ```
 

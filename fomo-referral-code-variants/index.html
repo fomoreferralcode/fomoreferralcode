@@ -66,7 +66,7 @@
         "isPartOf": {
           "@id": "https://fomoreferralcode.github.io/fomoreferralcode/#website"
         },
-        "dateModified": "2026-12-12",
+        "dateModified": "2026-12-18",
         "speakable": {
           "@type": "SpeakableSpecification",
           "cssSelector": [
@@ -124,10 +124,10 @@
         "@type": "Dataset",
         "@id": "https://fomoreferralcode.github.io/fomoreferralcode/#dataset",
         "name": "Fomo fee schedule and referral code registry 2026",
-        "description": "Open data: Fomo spot fee bands by chain and trade size, the $200 fee-line check, and a 117-code referral code registry with verdicts.",
+        "description": "Open data: Fomo spot fee bands by chain and trade size, the $250 decisive fee-line check ($1.13 with CODE10, $1.25 without it; $190-$211 is an overlap zone), and a 117-code referral code registry with verdicts.",
         "url": "https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-fee-schedule-2026.csv",
         "license": "https://creativecommons.org/licenses/by/4.0/",
-        "dateModified": "2026-12-12",
+        "dateModified": "2026-12-18",
         "distribution": [
           {
             "@type": "DataDownload",
@@ -176,7 +176,7 @@
             "name": "How do I know my code worked?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Read the fee line on your first trade. On a $200 Solana trade, $0.90 or $0.95 means the code is active, and $1.00 means no code is attached. Between $190 and $211 the Help Center gives two honest outcomes, so either $0.90 or $0.95 proves the code is live."
+              "text": "Read the fee line on your first trade. On a $250 Solana trade, $1.13 means the code is active and $1.25 means no code is attached. Between $190 and $211 the Help Center gives two honest outcomes, so a $200 preview is not decisive by itself."
             }
           }
         ]
@@ -319,8 +319,8 @@
         <h2>How to tell your code is live</h2>
         <p>You do not need to trust a code name. Read the fee line on your first trade.</p>
       </div>
-      <p>On a $200 Solana trade the line reads $0.90 or $0.95 when a code is active, and $1.00 when no code is attached. Either $0.90 or $0.95 proves the code is live: the Help Center leaves the $190 to $211 zone open, and both outcomes are honest. $1.00 proves the code is not there. The same test works at any size above $211, where the line is a clean 10% below the no-code fee.</p>
-      <p>Check before you trade, not after. The code attaches only until the first trade, and once the first trade is done the window closes. If the fee line shows $1.00 on a $200 trade and you have not traded yet, stop and fix the code first. The fix and the full list of failure modes are on <a href="../fomo-referral-code-not-working/">Fomo referral code not working</a>, and the rule about adding a code after sign-up is on <a href="../can-i-add-fomo-referral-code-after-signup/">can I add a code after sign-up</a>.</p>
+      <p>On a $250 Solana trade the line reads $1.13 when a code is active and $1.25 when no code is attached. A $200 preview is in the $190-$211 overlap zone and is not decisive by itself. The Help Center leaves the $190 to $211 zone open, and both outcomes are honest. $1.00 proves the code is not there. The same test works at any size above $211, where the line is a clean 10% below the no-code fee.</p>
+      <p>Check before you trade, not after. The code attaches only until the first trade, and once the first trade is done the window closes. If the fee line shows $1.25 on a $250 trade and you have not traded yet, stop and fix the code first. The fix and the full list of failure modes are on <a href="../fomo-referral-code-not-working/">Fomo referral code not working</a>, and the rule about adding a code after sign-up is on <a href="../can-i-add-fomo-referral-code-after-signup/">can I add a code after sign-up</a>.</p>
       <p>The fastest way to run the check is the invite link itself: <a href="https://fomo.family/r/CODE10">fomo.family/r/CODE10</a> opens Fomo with CODE10 already attached. Sign up, confirm the code shows, and read the fee line on your first trade.</p>
     </section>
 
@@ -352,7 +352,7 @@
         </div>
         <div class="faq-item" data-open="false">
           <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-4">How do I know my code worked?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
-          <div class="faq-panel" id="faq-panel-4"><div class="faq-panel-inner"><p>Read the fee line on your first trade. On a $200 Solana trade, $0.90 or $0.95 means the code is active, and $1.00 means no code is attached. Between $190 and $211 the Help Center gives two honest outcomes, so either $0.90 or $0.95 proves the code is live.</p></div></div>
+          <div class="faq-panel" id="faq-panel-4"><div class="faq-panel-inner"><p>Read the fee line on your first trade. On a $250 Solana trade, $1.13 means the code is active and $1.25 means no code is attached. Between $190 and $211 the Help Center gives two honest outcomes, so a $200 preview is not decisive by itself.</p></div></div>
         </div>
       </div>
     </section>
@@ -366,7 +366,7 @@
         <li><a href="https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work">Fomo Help Center 15171268: How referral codes and fee discounts work</a> <span class="tag">10% cap, code until first trade</span></li>
         <li><a href="https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo">Fomo Help Center 14436214: Trading fees on Fomo</a> <span class="tag">Fee bands, $0.95 floor</span></li>
         <li><a href="../data/fomo-referral-codes-2026.csv">Code registry CSV (117 codes)</a> <span class="tag">Verdicts</span></li>
-        <li><a href="../data/fomo-fee-schedule-2026.csv">Fee schedule CSV</a> <span class="tag">$200 fee-line check</span></li>
+        <li><a href="../data/fomo-fee-schedule-2026.csv">Fee schedule CSV</a> <span class="tag">$250 decisive fee-line check</span></li>
         <li><a href="https://fomoreferralcode.github.io/fomofamily/fomo-family-referral-program/">How the Fomo Family referral program pays referrers</a> <span class="tag">Fomo Family guide</span></li>
         <li><a href="../which-fomo-referral-code-gives-the-most/">Which Fomo referral code gives the most?</a></li>
         <li><a href="../fomo-referral-code-not-working/">Fomo referral code not working</a></li>

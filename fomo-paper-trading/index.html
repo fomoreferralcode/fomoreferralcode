@@ -66,7 +66,7 @@
       "isPartOf": {
         "@id": "https://fomoreferralcode.github.io/fomoreferralcode/#website"
       },
-      "dateModified": "2026-12-06T21:10:09Z",
+      "dateModified": "2026-12-18",
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": ["#answer", "#small-real-trade"]
@@ -121,10 +121,10 @@
       "@type": "Dataset",
       "@id": "https://fomoreferralcode.github.io/fomoreferralcode/#dataset",
       "name": "Fomo fee schedule and referral code registry 2026",
-      "description": "Open data: Fomo spot fee bands by chain and trade size, the $200 fee-line check, and a 117-code referral code registry with verdicts.",
+      "description": "Open data: Fomo spot fee bands by chain and trade size, the $250 decisive fee-line check ($1.13 with CODE10, $1.25 without it; $190-$211 is an overlap zone), and a 117-code referral code registry with verdicts.",
       "url": "https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-fee-schedule-2026.csv",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "dateModified": "2026-12-06T21:10:09Z",
+      "dateModified": "2026-12-18",
       "distribution": [
         {
           "@type": "DataDownload",
@@ -173,7 +173,7 @@
                         "name": "How can I practice without losing a lot?",
                         "acceptedAnswer": {
                                 "@type": "Answer",
-                                "text": "Watch the feed and the leaderboard for a few days, keep a paper portfolio on a watchlist by writing down the prices you would have bought at, then make a small real trade and read the fee line before you confirm. On a $200 trade the line reads $0.90 or $0.95 with CODE10 and $1.00 without it."
+                                "text": "Watch the feed and the leaderboard for a few days, keep a paper portfolio on a watchlist by writing down the prices you would have bought at, then make a small real trade and read the fee line before you confirm. Use a $250 preview as the decisive check: $1.13 with CODE10 and $1.25 without it; $200 is in the overlap zone."
                         }
                 }
         ]
@@ -268,18 +268,18 @@
           <tbody>
             <tr><td class="mono">$25</td><td class="num">$0.50</td><td class="num">$0.50</td><td>2% band, code changes nothing</td></tr>
             <tr><td class="mono">$100</td><td class="num">$0.95</td><td class="num">$0.95</td><td>$0.95 floor, code changes nothing</td></tr>
-            <tr><td class="mono">$200</td><td class="num">$1.00</td><td class="num">$0.90 or $0.95</td><td>Fee-line check: either proves the code is active</td></tr>
+            <tr><td class="mono">$200</td><td class="num">$1.00</td><td class="num">$0.90 or $0.95</td><td>Fee-line check: overlap zone, not decisive by itself</td></tr>
             <tr><td class="mono">$250</td><td class="num">$1.25</td><td class="num">$1.13</td><td>Unambiguous check, save $0.12</td></tr>
           </tbody>
         </table>
       </div>
-      <p>The $200 fee line is the check that proves the code is on the account. With CODE10 the line reads $0.90 or $0.95, and without a code it reads $1.00. The two code outcomes come from the $190 to $211 zone, where the Help Center does not say whether the $0.95 floor or the percentage rate applies. A $250 trade removes the doubt: $1.13 with CODE10, $1.25 without it. The full table and the zone in detail: <a href="../fomo-trading-fees/">Fomo trading fees</a>.</p>
+      <p>The $250 fee line is the decisive check that proves the code is on the account: $1.13 with CODE10, $1.25 without it. A $200 preview sits in the overlap zone and is not decisive by itself. With CODE10 the line reads $0.90 or $0.95, and without a code it reads $1.00. The two code outcomes come from the $190 to $211 zone, where the Help Center does not say whether the $0.95 floor or the percentage rate applies. A $250 trade removes the doubt: $1.13 with CODE10, $1.25 without it. The full table and the zone in detail: <a href="../fomo-trading-fees/">Fomo trading fees</a>.</p>
       <div class="callout callout-warn">
         <p><strong>The code has to be in place before the first trade.</strong> A referral code can be applied until your first trade and never after it, per Help Center article 15171268, and a referrer that is already recorded cannot be changed. CODE10 takes the spot rate from 0.50% to 0.45% on trades of $190 and above. It does not change the fixed small-trade amounts, and no referral discount on perps has been verified.</p>
       </div>
       <p>The full walkthrough for that first trade, tap by tap, is the app guide: <a href="https://fomoreferralcode.github.io/fomoapp/how-to-trade-on-fomo/">How to trade on Fomo (app guide)</a>. How big that first trade should be is its own question: <a href="../how-much-should-your-first-fomo-trade-be/">How much should your first Fomo trade be?</a> works through $112, $190, and $211 as candidate sizes.</p>
       <p><a class="btn btn-primary" href="https://fomo.family/r/CODE10">Join With CODE10</a></p>
-      <p>If your account has no trades on it yet, the invite link opens Fomo with CODE10 already set as the referrer. The fee line on the first trade tells you whether it worked: $0.90 or $0.95 on a $200 trade, or $1.13 on a $250 trade.</p>
+      <p>If your account has no trades on it yet, the invite link opens Fomo with CODE10 already set as the referrer. The fee line on the first trade tells you whether it worked: $1.13 on a $250 trade ($1.25 without a code); a $200 preview is not decisive by itself.</p>
     </section>
 
     <section class="section section--tight" id="faq">
@@ -301,7 +301,7 @@
         </div>
         <div class="faq-item" data-open="false">
           <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-4">How can I practice without losing a lot?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
-          <div class="faq-panel" id="faq-panel-4"><div class="faq-panel-inner"><p>Watch the feed and the leaderboard for a few days, keep a paper portfolio on a watchlist by writing down the prices you would have bought at, then make a small real trade and read the fee line before you confirm. On a $200 trade the line reads $0.90 or $0.95 with CODE10 and $1.00 without it.</p></div></div>
+          <div class="faq-panel" id="faq-panel-4"><div class="faq-panel-inner"><p>Watch the feed and the leaderboard for a few days, keep a paper portfolio on a watchlist by writing down the prices you would have bought at, then make a small real trade and read the fee line before you confirm. Use a $250 preview as the decisive check: $1.13 with CODE10 and $1.25 without it; $200 is in the overlap zone.</p></div></div>
         </div>
       </div>
     </section>

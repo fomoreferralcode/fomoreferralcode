@@ -3,13 +3,13 @@
 
 Computes no-code vs CODE10 spot fees per Help Center #14436214 (fee bands)
 and #15171268 (10% discount, 0.50% -> 0.45%, code until first trade,
-referrer earns 25% of referred fees). Also runs the $200 three-outcome
-fee-line check and audits the 117-code registry CSV.
+referrer earns 25% of referred fees). Also runs the $250 decisive fee-line check
+($1.13 with CODE10, $1.25 without it; $190-$211 overlap zone) and audits the 117-code registry CSV.
 
 Usage:
     python3 scripts/fomo_fee_audit.py 250
     python3 scripts/fomo_fee_audit.py 250 --chain base --json
-    python3 scripts/fomo_fee_audit.py --check-200
+    python3 scripts/fomo_fee_audit.py --check-250
     python3 scripts/fomo_fee_audit.py --audit-registry data/fomo-referral-codes-2026.csv
     python3 scripts/fomo_fee_audit.py --check-fees
 """
@@ -77,8 +77,8 @@ def quote_spot_fee(order_usd: float, chain: str = "solana", has_code: bool = Tru
     }
 
 
-def check_200() -> dict:
-    """The $200 fee-line check: three honest outcomes on a Solana trade."""
+def check_250() -> dict:
+    """The $250 decisive fee-line check, with the $200 overlap outcomes."""
     return {
         "order_usd": 200,
         "chain": "solana",
@@ -88,10 +88,10 @@ def check_200() -> dict:
         "zone_note": (
             "190 to 211 USDC is unanswered by the Help Center: "
             "0.95 / 0.0045 = 211.11, so the floor and the percentage rate "
-            "cross at about $211. Either $0.90 or $0.95 proves the code "
-            "is active; $1.00 proves it is not."
+            "cross at about $211. A $200 preview is not decisive "
+            "by itself; use $250: $1.13 with CODE10, $1.25 without it."
         ),
-        "unambiguous_check": {"order_usd": 250, "no_code_usd": 1.25, "code10_usd": 1.13},
+        "decisive_check": {"order_usd": 250, "no_code_usd": 1.25, "code10_usd": 1.13},
     }
 
 
@@ -215,8 +215,8 @@ def main() -> None:
                         help="Target chain: solana, base, bnb, monad, ethereum, robinhood, arc, elysium")
     parser.add_argument("--no-code", action="store_true",
                         help="Quote without a referral code")
-    parser.add_argument("--check-200", action="store_true",
-                        help="Print the $200 three-outcome fee-line check")
+    parser.add_argument("--check-250", "--check-200", dest="check_250", action="store_true",
+                        help="Print the $250 decisive fee-line check ($200 overlap zone included)")
     parser.add_argument("--audit-registry", metavar="CSV",
                         help="Audit a referral code registry CSV")
     parser.add_argument("--check-fees", action="store_true",
@@ -228,18 +228,20 @@ def main() -> None:
     if args.check_fees:
         sys.exit(0 if cmd_check_fees([]) == 0 else 1)
 
-    if args.check_200:
-        out = check_200()
+    if args.check_250:
+        out = check_250()
         if args.json:
             print(json.dumps(out, indent=2))
             return
-        print("Fomo $200 Fee-Line Check | Solana lowest-fee route")
+        print("Fomo $250 Decisive Fee-Line Check | Solana lowest-fee route")
+        print("Decisive check: $250 trade -> $1.13 with CODE10, $1.25 without it")
+        print("$200 overlap-zone outcomes (not decisive by itself):")
         print("No code: $%.2f" % out["no_code_usd"])
         print("CODE10 + percentage rate: $%.2f" % out["code10_percentage_rate_usd"])
         print("CODE10 + fixed floor: $%.2f" % out["code10_fixed_floor_usd"])
         print(out["zone_note"])
-        u = out["unambiguous_check"]
-        print("Unambiguous check: $%d trade -> $%.2f no code, $%.2f with CODE10"
+        u = out["decisive_check"]
+        print("Decisive check: $%d trade -> $%.2f no code, $%.2f with CODE10"
               % (u["order_usd"], u["no_code_usd"], u["code10_usd"]))
         return
 

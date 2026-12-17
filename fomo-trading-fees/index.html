@@ -60,9 +60,9 @@
       "@id": "https://fomoreferralcode.github.io/fomoreferralcode/fomo-trading-fees/#webpage",
       "url": "https://fomoreferralcode.github.io/fomoreferralcode/fomo-trading-fees/",
       "name": "Fomo Trading Fees: The Honest Table (CODE10: 0.50% to 0.45%)",
-      "description": "Fomo trading fees, honestly: Solana bands, EVM routes, the $200 three-outcome check, perps, and gas on Solana only.",
+      "description": "Fomo trading fees, honestly: Solana bands, EVM routes, the $250 decisive check ($1.13 with CODE10, $1.25 without it) and the $190-$211 overlap zone, perps, and gas on Solana only.",
       "isPartOf": { "@id": "https://fomoreferralcode.github.io/fomoreferralcode/#website" },
-      "dateModified": "2026-12-06T17:13:04Z",
+      "dateModified": "2026-12-18",
       "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["#solana", "#check-200"] }
     },
     {
@@ -102,10 +102,10 @@
       "@type": "Dataset",
       "@id": "https://fomoreferralcode.github.io/fomoreferralcode/#dataset",
       "name": "Fomo fee schedule and referral code registry 2026",
-      "description": "Open data: Fomo spot fee bands by chain and trade size, the $200 fee-line check, and a 117-code referral code registry with verdicts.",
+      "description": "Open data: Fomo spot fee bands by chain and trade size, the $250 decisive fee-line check ($1.13 with CODE10, $1.25 without it; $190-$211 is an overlap zone), and a 117-code referral code registry with verdicts.",
       "url": "https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-fee-schedule-2026.csv",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "dateModified": "2026-12-06T17:13:04Z",
+      "dateModified": "2026-12-18",
       "distribution": [
         { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-fee-schedule-2026.csv", "name": "Fomo fee schedule 2026" },
         { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-referral-codes-2026.csv", "name": "Fomo referral code registry 2026 (117 codes)" }
@@ -116,7 +116,7 @@
       "@id": "https://fomoreferralcode.github.io/fomoreferralcode/fomo-trading-fees/#faq",
       "mainEntity": [
         { "@type": "Question", "name": "What is the Fomo trading fee?", "acceptedAnswer": { "@type": "Answer", "text": "The standard spot fee is 0.50% per trade on the percentage tier. With a referral code such as CODE10 it is 0.45%. On the Solana lowest-fee route, small trades use fixed amounts instead: $0.10 under $5, 2% from $5 to under $47.50, and a $0.95 floor from $47.50 to $190." } },
-        { "@type": "Question", "name": "Why is my $200 Fomo trade fee $0.95 and not $0.90?", "acceptedAnswer": { "@type": "Answer", "text": "A $200 trade can honestly cost $0.90 or $0.95 with a code. $0.90 is the percentage rate (0.45% of $200). $0.95 is the fixed floor. The Help Center does not say whether the floor applies with a code in the $190 to $211 zone. Either amount proves the code is active; $1.00 would prove it is not." } },
+        { "@type": "Question", "name": "Why is my $200 Fomo trade fee $0.95 and not $0.90?", "acceptedAnswer": { "@type": "Answer", "text": "A $200 trade can honestly cost $0.90 or $0.95 with a code. $0.90 is the percentage rate (0.45% of $200). $0.95 is the fixed floor. The Help Center does not say whether the floor applies with a code in the $190 to $211 zone. Use $250 as the decisive check: $1.13 with CODE10, $1.25 without it." } },
         { "@type": "Question", "name": "Does Fomo cover gas?", "acceptedAnswer": { "@type": "Answer", "text": "On Solana only. Fomo covers network gas, priority fees, and token rent on Solana. On every other network, network fees are paid by you on top of the 0.50% fee." } },
         { "@type": "Question", "name": "What are Fomo perps fees?", "acceptedAnswer": { "@type": "Answer", "text": "Perps taker fees are about 0.095% per leg, or about $1.90 per $1,000 round trip. No referral discount on perps has been verified." } }
       ]
@@ -156,7 +156,7 @@
         <div class="hero-copy">
           <p class="kicker"><span class="dot"></span> Verified &middot; Checked 6 December 2026</p>
           <h1>Fomo Trading Fees: The Full Table, Flat Band Included</h1>
-          <p class="lede">This is the fee table page. The standard spot fee is 0.50% per trade. With CODE10 it is 0.45%. On Solana, small trades use fixed amounts instead, gas is covered, and the $200 fee line has three honest outcomes. Everything below comes from Help Center articles 14436214 and 15171268.</p>
+          <p class="lede">This is the fee table page. The standard spot fee is 0.50% per trade. With CODE10 it is 0.45%. On Solana, small trades use fixed amounts instead, gas is covered, and the $250 fee line is the decisive check ($1.13 with CODE10, $1.25 without it), while $190-$211 is an overlap zone. Everything below comes from Help Center articles 14436214 and 15171268.</p>
         </div>
         <div class="hero-side">
           <div class="code-card">
@@ -254,7 +254,7 @@
 
     <section class="section" id="check-200">
       <div class="section-head">
-        <h2>The $200 check and the $190 to $211 zone</h2>
+        <h2>The $250 decisive check and the $190-$211 overlap zone</h2>
       </div>
       <p class="table-hint">Swipe to see the full table</p>
       <div class="table-wrap">
@@ -269,7 +269,7 @@
         </table>
       </div>
       <div class="callout callout-warn">
-        <p><strong>The $190 to $211 zone is unanswered.</strong> At $190 the percentage rate equals the floor exactly (0.50% of $190 = $0.95). With a code, the percentage rate (0.45%) only passes the $0.95 floor at about $211: 0.95 / 0.0045 = 211.11. The Help Center does not say whether the floor applies with a code in that zone. So a $200 trade with CODE10 can honestly read $0.90 (percentage rate) or $0.95 (floor). Either one proves the code is active. $1.00 proves it is not. A $250 trade is unambiguous: $1.13 with CODE10, $1.25 without it.</p>
+        <p><strong>The $190 to $211 zone is unanswered.</strong> At $190 the percentage rate equals the floor exactly (0.50% of $190 = $0.95). With a code, the percentage rate (0.45%) only passes the $0.95 floor at about $211: 0.95 / 0.0045 = 211.11. The Help Center does not say whether the floor applies with a code in that zone. So a $200 trade with CODE10 can honestly read $0.90 (percentage rate) or $0.95 (floor). That overlap is why $200 is not decisive by itself; use $250 ($1.13 with CODE10, $1.25 without it).</p>
       </div>
     </section>
 
@@ -298,7 +298,7 @@
         </div>
         <div class="faq-item" data-open="false">
           <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-2">Why is my $200 Fomo trade fee $0.95 and not $0.90?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
-          <div class="faq-panel" id="faq-panel-2"><div class="faq-panel-inner"><p>A $200 trade can honestly cost $0.90 or $0.95 with a code. $0.90 is the percentage rate (0.45% of $200). $0.95 is the fixed floor. The Help Center does not say whether the floor applies with a code in the $190 to $211 zone. Either amount proves the code is active; $1.00 would prove it is not.</p></div></div>
+          <div class="faq-panel" id="faq-panel-2"><div class="faq-panel-inner"><p>A $200 trade can honestly cost $0.90 or $0.95 with a code. $0.90 is the percentage rate (0.45% of $200). $0.95 is the fixed floor. The Help Center does not say whether the floor applies with a code in the $190 to $211 zone. Use $250 as the decisive check: $1.13 with CODE10, $1.25 without it.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
           <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-3">Does Fomo cover gas?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
