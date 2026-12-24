@@ -12,7 +12,7 @@ Live site: https://fomoreferralcode.github.io/fomoreferralcode/
 
 Join with CODE10: https://fomo.family/r/CODE10
 
-Fee facts checked 6 December 2026 against Fomo Help Center articles 15171268, 14436214, 14436558, and 15453645; the code registry below was checked 1 to 8 December 2026. This README was last updated on 16 December 2026.
+Fee facts checked 6 December 2026 against Fomo Help Center articles 15171268, 14436214, 14436558, and 15453645; the code registry below was checked 1 to 8 December 2026. The nine-chain list, including Ink, was checked 24 December 2026 against Help Center articles 14436558, 14434419, and 14436214, updated 23 December 2026. This README was last updated on 24 December 2026.
 
 Disclosure: the owner of CODE10 earns 25% of the spot trading fees paid by referred users, paid by Fomo out of that fee, not added on top. Referral rewards also count perps activity; Fomo has not published the perps reward rate, so 25% is the spot rate only. An invitee discount on perps fees is not documented. Independent guide, not affiliated with FOMO Labs, Inc. Trading can lose money; this is not financial advice.
 
@@ -39,6 +39,7 @@ Disclosure: the owner of CODE10 earns 25% of the spot trading fees paid by refer
 - **Can I add a code after sign-up?** Yes, but only before the first trade and only if no referrer is recorded yet. Ask in-app support (Portfolio, gear icon, Help and Support, Contact support). After the first trade, the referrer is locked and cannot be changed.
 - **Which code gives the most?** Every valid code gives the same 10%. GET100 (100%) and TRADINGFEE (50%) are false. Fomo pays no cashback itself (Terms 8.3). DEAL 17.5% and JOIN2026 15% are promises by the code owners, paid by them if paid at all, outside the app.
 - **What does the referrer earn?** 25% of the spot fee the referred trader pays, paid by Fomo out of its own fee, not added to the trade. Referral rewards also count perps activity, at a rate Fomo has not published; 25% is the spot rate only. On a $250 trade with CODE10 the fee is $1.13 and the referrer share is $0.28.
+- **Supported chains:** Nine chains on one cash balance, no bridging or chain switching: Solana, Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, Elysium, and Ink. Ink is EVM, same EVM address, app from 1.113.0, USDC deposits on Ink, 0.50% plus network fee, explorer explorer.inkonchain.com.
 - **Gas and perps:** Gas, priority fees, and first SPL token rent are covered on Solana only. Perps taker fees are about 0.095% per leg, about $1.90 per $1,000 round trip. No referral discount on perps has been verified for the person who signs up.
 
 ## The fee check
@@ -69,7 +70,7 @@ The $190 to $211 zone has two honest outcomes. The Help Center does not say whet
 | [Fomo vs Pump.fun App: Fees, $50 Bonus, and CODE10](https://fomoreferralcode.github.io/fomoreferralcode/fomo-vs-pump-fun-app/) | Honest vs page: Pump.fun is cheaper per trade, Fomo wins on majors, chains, gas |
 | [Is Fomo Legit? Evidence, Funding, and Scam Domains](https://fomoreferralcode.github.io/fomoreferralcode/is-fomo-legit/) | Answers the negative reviews with funding, stores, custody, scam domains |
 | [Fomo Referral Code Not Working? 8 Cases and Fixes](https://fomoreferralcode.github.io/fomoreferralcode/fomo-referral-code-not-working/) | Situation table from the 10 November 2026 rule; deposit is not a trade |
-| [Fomo Gas Fees by Chain: Solana $0 vs Ethereum and Base](https://fomoreferralcode.github.io/fomoreferralcode/fomo-gas-fees-by-chain/) | Per-chain gas table: Solana $0 covered, other chains 0.50% plus network fee, Ethereum highest |
+| [Fomo Gas Fees by Chain: Solana $0 vs Ethereum and Base](https://fomoreferralcode.github.io/fomoreferralcode/fomo-gas-fees-by-chain/) | Per-chain gas table for nine chains: Solana $0 covered, other eight chains 0.50% plus network fee, Ethereum highest |
 | [Is Fomo Available in Your Country? 18+ and Blocked List](https://fomoreferralcode.github.io/fomoreferralcode/is-fomo-available-in-your-country/) | Three checks: 13 blocked places, perps and token limits, payment methods |
 | [How Much Should Your First Fomo Trade Be? $112, $190, $211](https://fomoreferralcode.github.io/fomoreferralcode/how-much-should-your-first-fomo-trade-be/) | Crossovers recomputed: $112 vs Phantom, $190 rate start, $211 full 0.45% |
 | [Fomo vs Coinbase Wallet: Swap Fees, DEX, and CODE10](https://fomoreferralcode.github.io/fomoreferralcode/fomo-vs-coinbase-wallet/) | Wallet vs wallet: swaps up to 1% against 0.50% to 0.45%, no referral discount verified |

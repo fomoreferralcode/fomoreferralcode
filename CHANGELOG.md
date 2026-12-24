@@ -3,6 +3,19 @@
 Notable changes to this guide, newest first. Dates are the day the change
 was published.
 
+## 24 December 2026
+
+- Chain list updated to nine chains with Ink: Solana, Base, BNB Chain,
+  Monad, Ethereum, Robinhood Chain, Arc, Elysium, and Ink, on one cash
+  balance with no bridging or chain switching. Ink is EVM on the same
+  EVM address, in the app from version 1.113.0, with USDC deposits on
+  Ink, a 0.50% fee plus network fee, and explorer
+  explorer.inkonchain.com. Checked against Help Center articles
+  14436558, 14434419, and 14436214, updated 23 December 2026. Fee
+  schedule CSV, fee audit CLI, llms.txt, and feed updated to match.
+  Historical keep-reading titles and dated competitor checks keep their
+  original wording.
+
 ## 16 December 2026
 
 - README refreshed: disclosure wording, related sites, page table, and

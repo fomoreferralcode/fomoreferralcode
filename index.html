@@ -11,8 +11,8 @@
   <meta name="theme-color" content="#09090b">
   <link rel="icon" type="image/png" href="/fomoreferralcode/assets/favicon.png">
   <link rel="canonical" href="https://fomoreferralcode.github.io/fomoreferralcode/">
-  <meta property="article:modified_time" content="2026-12-06T16:49:35Z">
-  <meta property="og:updated_time" content="2026-12-06T16:49:35Z">
+  <meta property="article:modified_time" content="2026-12-24">
+  <meta property="og:updated_time" content="2026-12-24">
   <meta property="og:locale" content="en_US">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://fomoreferralcode.github.io/fomoreferralcode/">
@@ -65,7 +65,7 @@
       "description": "Verified Fomo referral code CODE10: 10% off spot fees (0.50% to 0.45%), the 117-code registry, fee math, and the $250 decisive fee-line check ($1.13 with CODE10, $1.25 without it; $190-$211 is an overlap zone).",
       "isPartOf": { "@id": "https://fomoreferralcode.github.io/fomoreferralcode/#website" },
       "about": { "@id": "https://fomoreferralcode.github.io/fomoreferralcode/#app" },
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-24",
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": ["#quick-answers", "#key-facts"]
@@ -110,7 +110,7 @@
       "description": "Open data: Fomo spot fee bands by chain and trade size, the $250 decisive fee-line check ($1.13 with CODE10, $1.25 without it; $190-$211 is an overlap zone), and a 117-code referral code registry with verdicts.",
       "url": "https://fomoreferralcode.github.io/fomoreferralcode/data/fomo-fee-schedule-2026.csv",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-24",
       "distribution": [
         {
           "@type": "DataDownload",
@@ -239,11 +239,12 @@
             <tr><td>Recorded referrer</td><td>Cannot be removed or changed</td><td>HC 15171268</td></tr>
             <tr><td>Solana gas</td><td>Covered by Fomo (gas, priority fees, token rent)</td><td>HC 14436214</td></tr>
             <tr><td>Other networks gas</td><td>Paid by you, on top of the 0.50% fee</td><td>HC 14436214</td></tr>
-            <tr><td>Supported chains</td><td>Solana, Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, Elysium</td><td>HC 14436558</td></tr>
+            <tr><td>Supported chains (nine)</td><td>Solana, Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, Elysium, and Ink</td><td>HC 14436558</td></tr>
             <tr><td>Perps taker fee</td><td class="mono">~0.095% per leg, about $1.90 per $1,000 round trip; no referral discount verified</td><td>HC 15453645</td></tr>
           </tbody>
         </table>
       </div>
+      <p>Ink is the ninth chain: an EVM chain on the same EVM address as the other EVM chains, in the app from version 1.113.0, with USDC deposits on Ink and a 0.50% fee plus the network fee. Its explorer is explorer.inkonchain.com. One cash balance covers all nine chains, with no bridging or chain switching. Chain list checked 24 December 2026 against Help Center articles 14436558, 14434419, and 14436214, updated 23 December 2026.</p>
     </section>
 
     <section class="section" id="fee-math">
@@ -277,7 +278,7 @@
           <div class="field"><label for="calc-chain">Chain</label>
             <select id="calc-chain">
               <option value="solana">Solana (lowest-fee route)</option>
-              <option value="evm">Base / BNB / Monad / Ethereum / Robinhood / Arc / Elysium</option>
+              <option value="evm">Base / BNB / Monad / Ethereum / Robinhood / Arc / Elysium / Ink</option>
             </select>
           </div>
           <button class="btn btn-primary" type="submit" id="calc-run">Calculate</button>
@@ -523,7 +524,7 @@ python3 scripts/fomo_fee_audit.py --audit-registry data/fomo-referral-codes-2026
       <ul class="link-list">
         <li><a href="https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work">Fomo Help Center 15171268: How referral codes and fee discounts work</a> <span class="tag">10% off, 0.50% to 0.45%, referrer 25%, code until first trade, referrer cannot be changed</span></li>
         <li><a href="https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo">Fomo Help Center 14436214: Trading fees on Fomo</a> <span class="tag">Solana bands, gas Solana-only, $0.95 floor</span></li>
-        <li><a href="https://help.fomo.family/en/articles/14436558-supported-chains">Fomo Help Center 14436558: Supported blockchains</a> <span class="tag">8 chains</span></li>
+        <li><a href="https://help.fomo.family/en/articles/14436558-supported-chains">Fomo Help Center 14436558: Supported blockchains</a> <span class="tag">9 chains</span></li>
         <li><a href="https://help.fomo.family/en/articles/15453645-perps-trading-fees">Fomo Help Center 15453645: Perps trading fees</a> <span class="tag">taker about 0.095% per leg</span></li>
         <li><a href="https://referralcode.site/">referralcode.site</a> <span class="tag">Main CODE10 site, 86 pages</span></li>
         <li><a href="https://fomofamilyweb.com/referral-code/">fomofamilyweb.com/referral-code/</a> <span class="tag">Sibling FREEFEES site (same owner)</span></li>

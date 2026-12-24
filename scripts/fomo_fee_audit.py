@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 SOLANA_STD_PCT = 0.0050
 REF_DISCOUNT = 0.10
-EVM_CHAINS = {"base", "bnb", "monad", "ethereum", "robinhood", "arc", "elysium"}
+EVM_CHAINS = {"base", "bnb", "monad", "ethereum", "robinhood", "arc", "elysium", "ink"}  # eight EVM chains; plus Solana, nine supported
 BASE_URL = "https://fomoreferralcode.github.io/fomoreferralcode/"
 
 
@@ -212,7 +212,7 @@ def main() -> None:
     parser.add_argument("order_usd", type=float, nargs="?", default=250.0,
                         help="Single swap order size in USDC/USD")
     parser.add_argument("--chain", default="solana",
-                        help="Target chain: solana, base, bnb, monad, ethereum, robinhood, arc, elysium")
+                        help="Target chain: solana, base, bnb, monad, ethereum, robinhood, arc, elysium, ink")
     parser.add_argument("--no-code", action="store_true",
                         help="Quote without a referral code")
     parser.add_argument("--check-250", "--check-200", dest="check_250", action="store_true",
