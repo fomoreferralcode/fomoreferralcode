@@ -12,9 +12,9 @@ Live site: https://fomoreferralcode.github.io/fomoreferralcode/
 
 Join with CODE10: https://fomo.family/r/CODE10
 
-Fee facts checked 6 December 2026 against Fomo Help Center articles 15171268, 14436214, 14436558, and 15453645; the code registry below was checked 1 to 8 December 2026. The nine-chain list, including Ink, was checked 24 December 2026 against Help Center articles 14436558, 14434419, and 14436214, updated 23 December 2026. This README was last updated on 24 December 2026.
+Fee facts checked 6 December 2026 against Fomo Help Center articles 15171268, 14436214, 14436558, and 15453645; the code registry below was checked 1 to 8 December 2026. The nine-chain list, including Ink, was checked 24 December 2026 against Help Center articles 14436558, 14434419, and 14436214, updated 23 December 2026. This README was last updated on 25 December 2026.
 
-Disclosure: the owner of CODE10 earns 25% of the spot trading fees paid by referred users, paid by Fomo out of that fee, not added on top. Referral rewards also count perps activity; Fomo has not published the perps reward rate, so 25% is the spot rate only. An invitee discount on perps fees is not documented. Independent guide, not affiliated with FOMO Labs, Inc. Trading can lose money; this is not financial advice.
+Disclosure: the owner of CODE10 earns 25% of the spot trading fees paid by referred users, paid by Fomo out of that fee, not added on top. Perps referral trades count only after the referrer holds USDC in their own perps account (earlier perps trades do not count, and perps rewards are separate from the cash balance); Fomo has not published the perps reward rate, so 25% is the spot rate only. An invitee discount on perps fees is not documented. Independent guide, not affiliated with FOMO Labs, Inc. Trading can lose money; this is not financial advice.
 
 ## Contents
 
@@ -38,7 +38,7 @@ Disclosure: the owner of CODE10 earns 25% of the spot trading fees paid by refer
 - **How to enter:** Paste the code on the "Enter referral code" screen before tapping "Finish setup", before the first trade.
 - **Can I add a code after sign-up?** Yes, but only before the first trade and only if no referrer is recorded yet. Ask in-app support (Portfolio, gear icon, Help and Support, Contact support). After the first trade, the referrer is locked and cannot be changed.
 - **Which code gives the most?** Every valid code gives the same 10%. GET100 (100%) and TRADINGFEE (50%) are false. Fomo pays no cashback itself (Terms 8.3). DEAL 17.5% and JOIN2026 15% are promises by the code owners, paid by them if paid at all, outside the app.
-- **What does the referrer earn?** 25% of the spot fee the referred trader pays, paid by Fomo out of its own fee, not added to the trade. Referral rewards also count perps activity, at a rate Fomo has not published; 25% is the spot rate only. On a $250 trade with CODE10 the fee is $1.13 and the referrer share is $0.28.
+- **What does the referrer earn?** 25% of the spot fee the referred trader pays, paid by Fomo out of its own fee, not added to the trade. Perps referral trades count only after the referrer holds USDC in their own perps account (earlier perps trades do not count, and perps rewards are separate from the cash balance), at a rate Fomo has not published; 25% is the spot rate only. On a $250 trade with CODE10 the fee is $1.13 and the referrer share is $0.28.
 - **Supported chains:** Nine chains on one cash balance, no bridging or chain switching: Solana, Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, Elysium, and Ink. Ink is EVM, same EVM address, app from 1.113.0, USDC deposits on Ink, 0.50% plus network fee, explorer explorer.inkonchain.com.
 - **Gas and perps:** Gas, priority fees, and first SPL token rent are covered on Solana only. Perps taker fees are about 0.095% per leg, about $1.90 per $1,000 round trip. No referral discount on perps has been verified for the person who signs up.
 
@@ -96,8 +96,10 @@ The $190 to $211 zone has two honest outcomes. The Help Center does not say whet
 | [referralcode.site](https://referralcode.site/) | Main site. 86 pages on the Fomo referral code, fees, safety, and comparisons. This hub is its open-data mirror. |
 | [Fomo Family guide](https://fomoreferralcode.github.io/fomofamily/) ([repo](https://github.com/fomoreferralcode/fomofamily)) | Branded front door for the "Fomo Family" phrase: what it is, how to join, the referral program, clans. |
 | [Fomo App guide](https://fomoreferralcode.github.io/fomoapp/) ([repo](https://github.com/fomoreferralcode/fomoapp)) | App-first front door: download, how to use the app, how to trade, the APK debunk. |
-| [Hugging Face datasets](https://huggingface.co/fomofamily) | Open datasets behind the fee and registry numbers. |
-| [Fee calculator space](https://huggingface.co/spaces/fomofamily/fomo-fee-calculator) | Interactive fee calculator. |
+| [CODE10 guides start page](https://xzxmuserver.github.io/) | Bridge to the CODE10 guides on the xzxmuserver.github.io host. |
+| [Fomo referral code CODE10 guide](https://xzxmuserver.github.io/code10/) | The CODE10 guide on xzxmuserver.github.io/code10. |
+| [Vercel fee guide](https://code10-fee-guide.vercel.app/) | CODE10 fee guide, best-code and coupon-code 2027 checks, and the $250 fee check. |
+| [Seedly: Best Fomo referral code 2027](https://seedly.sg/posts/best-fomo-referral-code-2027-code10-working-10-off-bigger-cashback-only-if-paid/) | CODE10 in 2027: working 10% off, bigger cashback only IF paid. |
 | [npm package](https://www.npmjs.com/package/fomo-fee-calculator-code10) | Fee calculator as an npm package. |
 | [Perplexity: Is Fomo legit?](https://www.perplexity.ai/session/305888d3-239e-4a46-bdae-816ed362e97e) | Legitimacy thread, sourced from the main site. |
 | [Threads @fomoreferralcode](https://www.threads.com/@fomoreferralcode) | Short CODE10 fee checks and code answers. |
@@ -110,7 +112,7 @@ Site files: [sitemap.xml](https://fomoreferralcode.github.io/fomoreferralcode/si
 
 - Not a download guide. App download and trade guides belong to the `fomoapp` repo.
 - Not the Fomo Family guide. The branded front door belongs to the `fomofamily` repo.
-- Not a promise of earnings. The referral program pays the referrer 25% of the referred spot fee (perps rewards also count, rate unpublished), but this hub states the rate, not a result.
+- Not a promise of earnings. The referral program pays the referrer 25% of the referred spot fee (perps referral trades count only after the referrer holds USDC in their own perps account, rate unpublished), but this hub states the rate, not a result.
 - Not a review. This hub does not score the app, does not name tokens, and gives no trading strategy.
 - Not affiliated with FOMO Labs, Inc. This is an independent open-source referral verification resource.
 
@@ -212,8 +214,10 @@ fomoreferralcode/
 - JomoBench: Who funded Fomo - https://jomobench.com/ecosystem/investors/
 - Gamma: Pump.fun referral bonus and $50 deposit match (reported) - https://gamma.app/docs/Pumpfun-Referral-Bonus-How-the-Fee-Cut-and-the-50-Deposit-Match-W-pi9k4bggd14uo2f
 - Main site: https://referralcode.site/
-- Hugging Face datasets: https://huggingface.co/fomofamily
-- Fee calculator space: https://huggingface.co/spaces/fomofamily/fomo-fee-calculator
+- CODE10 guides start page: https://xzxmuserver.github.io/
+- Fomo referral code CODE10 guide: https://xzxmuserver.github.io/code10/
+- Vercel fee guide: https://code10-fee-guide.vercel.app/
+- Seedly, best Fomo referral code 2027: https://seedly.sg/posts/best-fomo-referral-code-2027-code10-working-10-off-bigger-cashback-only-if-paid/
 - npm package: https://www.npmjs.com/package/fomo-fee-calculator-code10
 - Perplexity: Is Fomo legit? - https://www.perplexity.ai/session/305888d3-239e-4a46-bdae-816ed362e97e
 - Fomo Terms of Service, last updated 26 October 2026 - https://fomo.family/terms

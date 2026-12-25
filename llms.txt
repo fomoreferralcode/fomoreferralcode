@@ -1,6 +1,6 @@
 # Fomo Referral Code CODE10 Hub
 
-> Independent open-source referral verification resource. Not affiliated with FOMO Labs, Inc. Checked 24 December 2026.
+> Independent open-source referral verification resource. Not affiliated with FOMO Labs, Inc. Checked 24 December 2026; link list updated 25 December 2026 (dead Hugging Face links removed, bridges added).
 
 ## Quick Answers
 
@@ -14,6 +14,9 @@
 - **Fomo vs Pump.fun app:** Pump.fun app charges 0.45% per trade, 0.40% with a code (reported, no Pump.fun fee page could be cited), plus a $50 deposit match with conditions. Fomo charges 0.50%, 0.45% with CODE10. Fomo wins on majors (0.05%), 9 chains, zero Solana gas.
 - **Is Fomo legit:** Real company, FOMO Labs Inc., $94M announced funding ($2M pre-seed, $17M Series A Benchmark, $75M Series B Index Ventures), App Store 4.8 (29K ratings counted 6 Dec 2026), Google Play 4.6 (1M+ downloads counted 6 Dec 2026). Not a regulated broker. Avoid fomo.gd, web-fomo.com, claim-fomo.family, fomoo.family, fomoappfamily.com.
 - **Code not working:** A deposit is not a trade, so the window stays open until the first trade. A recorded referrer cannot be changed. Support path: Portfolio, gear, Help and Support, Contact support.
+- **Account referrer: None:** If Settings/Profile shows "Account referrer: None" and you have not made your first trade, CODE10 can still be added on the same account. None plus a first trade means the window is closed; a name there means a referrer is already locked. A deposit is not a trade. Do not open a second account to get around it.
+- **2027:** CODE10 is the same code in 2027: the documented benefit is still 10% off spot fees, 0.50% to 0.45%, recorded before the first trade. No new 2027 rate is documented; a bigger number in a code name is a label, and cashback from another code owner only counts IF paid.
+- **Disclosure:** The owner of CODE10 earns 25% of the spot trading fees paid by referred users, paid by Fomo out of that fee, not added on top. Perps referral trades count only after the referrer holds USDC in their own perps account (earlier perps trades do not count, and perps rewards are separate from the cash balance); Fomo has not published the perps reward rate, so 25% is the spot rate only. An invitee discount on perps fees is not documented.
 - **Gas by chain:** Solana gas is $0, covered by Fomo. The other eight chains charge 0.50% plus a network fee you pay. Ethereum is the most expensive, and it applies to sells too.
 - **Availability:** Yes in most countries, except 13 blocked places in Terms section 1 (26 Oct 2026). Perps closed to US persons, tokenized assets closed to US/CA/UK/CH, 18+.
 - **First trade size:** Below $112 Phantom is cheaper, above $112 Fomo wins, above $211 the 0.45% rate applies in full. Apple Pay from $5, sell from 2 USDC, perps from 15 USDC.
@@ -40,6 +43,16 @@
 - [How to Sign Up for Fomo: Apple ID, Google, and CODE10](https://fomoreferralcode.github.io/fomoreferralcode/how-to-sign-up-for-fomo/)
 - [Fake Fomo Websites: 5 Verified Scam Domains to Avoid](https://fomoreferralcode.github.io/fomoreferralcode/fake-fomo-websites/)
 - [Fomo vs Moonshot: Fees, $0.99 Minimum, and CODE10](https://fomoreferralcode.github.io/fomoreferralcode/fomo-vs-moonshot/)
+- [How to Deposit on Fomo: Methods, Limits, and Timing](https://fomoreferralcode.github.io/fomoreferralcode/fomo-deposit/)
+- [Fomo Perps Guide: Fees, Leverage, Liquidation](https://fomoreferralcode.github.io/fomoreferralcode/fomo-perps-guide/)
+- [Fomo vs GMGN: Fees, Copy Trading, and Keys](https://fomoreferralcode.github.io/fomoreferralcode/fomo-vs-gmgn/)
+- [How to Trade Memecoins on Fomo: Fees and CODE10](https://fomoreferralcode.github.io/fomoreferralcode/fomo-memecoin-trading/)
+- [Fomo Age Requirement: 18+, Blocked Places, and Perps](https://fomoreferralcode.github.io/fomoreferralcode/fomo-age-requirement/)
+- [Fomo Paper Trading: Does Fomo Have a Demo Mode?](https://fomoreferralcode.github.io/fomoreferralcode/fomo-paper-trading/)
+- [Fomo Referral Code Variants: Same Box, Same 10%](https://fomoreferralcode.github.io/fomoreferralcode/fomo-referral-code-variants/)
+- [Fomo Family Referral Code: Join With CODE10 for 10% Off](https://fomoreferralcode.github.io/fomoreferralcode/fomo-family-referral-code/)
+- [Fomo vs Axiom: Fees, the 20% Claim, and CODE10](https://fomoreferralcode.github.io/fomoreferralcode/fomo-vs-axiom/)
+- [Fomo Referral Codes We Checked: 8 Verdicts](https://fomoreferralcode.github.io/fomoreferralcode/fomo-referral-codes-we-checked/)
 
 ## Open Data
 
@@ -63,8 +76,11 @@ python3 scripts/fomo_fee_audit.py --audit-registry data/fomo-referral-codes-2026
 - Fomo Help Center 14436558: Supported blockchains - https://help.fomo.family/en/articles/14436558-supported-chains
 - Fomo Help Center 15453645: Perps trading fees - https://help.fomo.family/en/articles/15453645-perps-trading-fees
 - Main site: https://referralcode.site/
-- Hugging Face datasets: https://huggingface.co/fomofamily
-- Fee calculator space: https://huggingface.co/spaces/fomofamily/fomo-fee-calculator
+- CODE10 guides start page: https://xzxmuserver.github.io/
+- Fomo referral code CODE10 guide: https://xzxmuserver.github.io/code10/
+- Vercel fee guide: https://code10-fee-guide.vercel.app/ (best code: https://code10-fee-guide.vercel.app/best-fomo-referral-code/ , coupon code 2027: https://code10-fee-guide.vercel.app/fomo-coupon-code-2027/ , fee check $250: https://code10-fee-guide.vercel.app/fomo-fee-check-250/)
+- Seedly, best Fomo referral code 2027: https://seedly.sg/posts/best-fomo-referral-code-2027-code10-working-10-off-bigger-cashback-only-if-paid/
+- Seedly, code not working / Account referrer: None: https://seedly.sg/posts/fomo-referral-code-not-working-code10-account-referrer-none-first-trade-250-check/
 - npm package: https://www.npmjs.com/package/fomo-fee-calculator-code10
 - Perplexity: Is Fomo legit? - https://www.perplexity.ai/session/305888d3-239e-4a46-bdae-816ed362e97e
 - App Store: fomo - never miss out, FOMO Labs Inc. - https://apps.apple.com/us/app/fomo-never-miss-out/id6741115427
@@ -89,13 +105,3 @@ python3 scripts/fomo_fee_audit.py --audit-registry data/fomo-referral-codes-2026
 ## Disclaimer
 
 Independent open-source referral verification resource. Not affiliated with FOMO Labs, Inc. Fomo is a trading app; trading can lose money. Referral counts and earnings are private and are never published here.
-- [How to Deposit on Fomo: Methods, Limits, and Timing](https://fomoreferralcode.github.io/fomoreferralcode/fomo-deposit/)
-- [Fomo Perps Guide: Fees, Leverage, Liquidation](https://fomoreferralcode.github.io/fomoreferralcode/fomo-perps-guide/)
-- [Fomo vs GMGN: Fees, Copy Trading, and Keys](https://fomoreferralcode.github.io/fomoreferralcode/fomo-vs-gmgn/)
-- [How to Trade Memecoins on Fomo: Fees and CODE10](https://fomoreferralcode.github.io/fomoreferralcode/fomo-memecoin-trading/)
-- [Fomo Age Requirement: 18+, Blocked Places, and Perps](https://fomoreferralcode.github.io/fomoreferralcode/fomo-age-requirement/)
-- [Fomo Paper Trading: Does Fomo Have a Demo Mode?](https://fomoreferralcode.github.io/fomoreferralcode/fomo-paper-trading/)
-- [Fomo Referral Code Variants: Same Box, Same 10%](https://fomoreferralcode.github.io/fomoreferralcode/fomo-referral-code-variants/)
-- [Fomo Family Referral Code: Join With CODE10 for 10% Off](https://fomoreferralcode.github.io/fomoreferralcode/fomo-family-referral-code/)
-- [Fomo vs Axiom: Fees, the 20% Claim, and CODE10](https://fomoreferralcode.github.io/fomoreferralcode/fomo-vs-axiom/)
-- [Fomo Referral Codes We Checked: 8 Verdicts](https://fomoreferralcode.github.io/fomoreferralcode/fomo-referral-codes-we-checked/)
