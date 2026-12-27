@@ -7,6 +7,7 @@
 ## Quick Answers
 
 - **Verified code:** CODE10 - 10% off Fomo spot fees, from 0.50% to 0.45% per trade. Apply at https://fomo.family/r/CODE10
+- **Fomo app referral code:** CODE10. Enter CODE10 at app login, or open https://fomo.family/r/CODE10 , before your first trade for 10% off the percentage spot fee, 0.50% to 0.45%. Decisive check: $250 preview $1.13 with CODE10 vs $1.25 without; under $190 on Solana the flat schedule applies and the saving is $0. Page: https://fomoreferralcode.github.io/fomoreferralcode/fomo-app-referral-code/
 - **How to enter:** Paste the code on the "Enter referral code" screen before tapping "Finish setup", before the first trade.
 - **After sign-up:** Yes, but only before the first trade and only if no referrer is recorded. Log in again and enter CODE10 when the app asks, or open the invite link and log in on the web. Ask in-app support only if a link signup recorded no referrer.
 - **Which code gives the most:** Every valid code gives the same 10%. GET100 (100%) and TRADINGFEE (50%) are false. DEAL 17.5% and JOIN2026 15% cashback are owner promises, IF paid.
@@ -53,6 +54,7 @@
 - [Fomo Paper Trading: Does Fomo Have a Demo Mode?](https://fomoreferralcode.github.io/fomoreferralcode/fomo-paper-trading/)
 - [Fomo Referral Code Variants: Same Box, Same 10%](https://fomoreferralcode.github.io/fomoreferralcode/fomo-referral-code-variants/)
 - [Fomo Family Referral Code: Join With CODE10 for 10% Off](https://fomoreferralcode.github.io/fomoreferralcode/fomo-family-referral-code/)
+- [Fomo App Referral Code: CODE10, 10% Off Spot Fees](https://fomoreferralcode.github.io/fomoreferralcode/fomo-app-referral-code/)
 - [Fomo vs Axiom: Fees, the 20% Claim, and CODE10](https://fomoreferralcode.github.io/fomoreferralcode/fomo-vs-axiom/)
 - [Fomo Referral Codes We Checked: 8 Verdicts](https://fomoreferralcode.github.io/fomoreferralcode/fomo-referral-codes-we-checked/)
 
