@@ -427,3 +427,6 @@ thead th { background: #10233c; }
 @media (prefers-reduced-motion: reduce) {
   .stickybar-join, .stickybar-copy { transition: none; }
 }
+
+.shelf-card .link-list li { padding: 0.75rem 0; }
+.shelf-note { color: var(--muted); font-size: 0.92rem; line-height: 1.55; margin: 0.35rem 0 0; }
