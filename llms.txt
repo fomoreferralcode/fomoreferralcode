@@ -31,13 +31,14 @@
 
 ## Champion guides elsewhere
 
-Sixteen curated links. The hub index shelf rotates when a stronger champion replaces a link.
+Seventeen curated links. The hub index shelf rotates when a stronger champion replaces a link.
 
 - [fomoreferralcodes.app rescue checklist](https://fomoreferralcodes.app/referral-code-not-working/) - The current rescue page for a code that did not attach, built around the Account referrer check and the first-trade deadline.
 - [Seedly discussion: documented 10% versus cashback promises](https://seedly.sg/posts/best-fomo-referral-code-2027-code10-working-10-off-bigger-cashback-only-if-paid/) - A community discussion that separates the documented fee discount from larger cashback claims that only count IF paid.
 - [Account referrer: None, explained before trade one](https://x.com/fomoappreferral/status/2137511521098060211) - The None rescue guide for accounts with no referrer recorded and no first trade yet. It had no exact inbound door in the discovery audit.
 - [Seedly rescue thread with the $250 check](https://seedly.sg/posts/fomo-referral-code-not-working-code10-account-referrer-none-first-trade-250-check/) - A second rescue surface that pairs the None check with a fee preview a reader can verify before trading.
 - [Run the $250 fee-line check](https://code10-fee-guide.vercel.app/fomo-fee-check-250/) - The decisive preview example: about $1.13 with a code and $1.25 without it on the standard percentage fee.
+- [Fomo fee and referral code dataset on Kaggle](https://www.kaggle.com/datasets/fomoappreferralcode/fomo-trading-fees-and-referral-code-dataset) - Open CSV data for the ten chains, fee examples by trade size, and the $250 receipt check.
 - [Why a referral code matters before the first trade](https://x.com/fomoappreferral/status/2137369192492056711) - The plain-language case for recording a code early, including the limits where a code saves nothing.
 - [Invite code, referral code, and where each one goes](https://x.com/fomoappreferral/status/2137350783830208930) - A long-form guide to the invite link, the login field, and the point where the window closes.
 - [Fomo versus Axiom on fees and workflow](https://x.com/fomoappreferral/status/2137570258231947385) - A comparison guide for traders choosing a second venue, with the fee difference stated in dollars.
