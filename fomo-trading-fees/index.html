@@ -211,7 +211,7 @@
           <div class="field"><label for="calc-chain">Chain</label>
             <select id="calc-chain">
               <option value="solana">Solana (lowest-fee route)</option>
-              <option value="evm">Base / BNB / Monad / Ethereum / Robinhood / Arc / Elysium / Ink</option>
+              <option value="evm">Base / BNB / Monad / Ethereum / Robinhood / Arc / Elysium / Ink / X Layer</option>
             </select>
           </div>
           <button class="btn btn-primary" type="submit" id="calc-run">Calculate</button>
@@ -230,7 +230,7 @@
     <section class="section" id="evm">
       <div class="section-head">
         <h2>Other networks</h2>
-        <p>Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, Elysium, and Ink all use the percentage tier: 0.50% without a code, 0.45% with one. These eight EVM chains plus Solana make nine supported chains on one cash balance, with no bridging or chain switching. The difference from Solana is gas: on every other network, network fees are paid by you on top of the 0.50% fee, and they show on the quote screen.</p>
+        <p>Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, Elysium, Ink, and X Layer all use the percentage tier: 0.50% without a code, 0.45% with one. These nine EVM chains plus Solana make ten supported chains on one cash balance, with no bridging or chain switching. The difference from Solana is gas: on every other network, network fees are paid by you on top of the 0.50% fee, and they show on the quote screen.</p>
       </div>
       <p class="table-hint">Swipe to see the full table</p>
       <div class="table-wrap">
@@ -245,6 +245,7 @@
             <tr><td>Arc</td><td class="num">0.50%</td><td class="num">0.45%</td><td>You pay</td><td>2 USDC</td></tr>
             <tr><td>Elysium</td><td class="num">0.50%</td><td class="num">0.45%</td><td>You pay</td><td>2 USDC</td></tr>
             <tr><td>Ink</td><td class="num">0.50%</td><td class="num">0.45%</td><td>You pay</td><td>Not stated</td></tr>
+            <tr><td>X Layer</td><td class="num">0.50%</td><td class="num">0.45%</td><td>You pay</td><td>Not stated</td></tr>
           </tbody>
         </table>
       </div>
@@ -317,7 +318,7 @@
       <ul class="link-list">
         <li><a href="https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo">Fomo Help Center 14436214: Trading fees on Fomo</a> <span class="tag">Solana bands, gas Solana-only, $0.95 floor</span></li>
         <li><a href="https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work">Fomo Help Center 15171268: How referral codes and fee discounts work</a> <span class="tag">10% off, percentage rate only</span></li>
-        <li><a href="https://help.fomo.family/en/articles/14436558-supported-chains">Fomo Help Center 14436558: Supported blockchains</a> <span class="tag">9 chains</span></li>
+        <li><a href="https://help.fomo.family/en/articles/14436558-supported-chains">Fomo Help Center 14436558: Supported blockchains</a> <span class="tag">10 chains</span></li>
         <li><a href="https://help.fomo.family/en/articles/15453645-perps-trading-fees">Fomo Help Center 15453645: Perps trading fees</a> <span class="tag">taker about 0.095% per leg</span></li>
         <li><a href="../data/fomo-fee-schedule-2026.csv">Open data: fee schedule CSV</a></li>
         <li><a href="https://referralcode.site/fomo-trading-fees/">referralcode.site: Fomo trading fees</a></li>
@@ -341,7 +342,7 @@
 
         <li><a href="https://mcpservers.org/servers/xzxmuserver/code10-fee-calculator">Fee data for AI agents: the MCP listing</a> <span class="tag">MCP listing</span></li>
 </ul>
-      <p class="small">Checked 1 January 2027. Ink is the ninth chain and X Layer the tenth: an EVM chain on the same EVM address as the other EVM chains, in the app from version 1.113.0, with USDC deposits on Ink and a 0.50% fee plus the network fee. Its explorer is explorer.inkonchain.com. One cash balance covers all ten chains, with no bridging or chain switching. Chain list checked 1 January 2027 against the Fomo Help Center. Open data for every number on this page: <a href="../data/fomo-fee-schedule-2026.csv">data/fomo-fee-schedule-2026.csv</a> &middot; <a href="../">Hub</a></p>
+      <p class="small">Checked 1 January 2027. Ink is the ninth chain (app version 1.113.0, explorer.inkonchain.com) and X Layer the tenth (app version 1.116.0, same EVM address as the other EVM chains). Both take USDC deposits and charge a 0.50% fee plus the network fee, 0.45% with a recorded code. One cash balance covers all ten chains, with no bridging or chain switching. Chain list checked 1 January 2027 against the Fomo Help Center. Open data for every number on this page: <a href="../data/fomo-fee-schedule-2026.csv">data/fomo-fee-schedule-2026.csv</a> &middot; <a href="../">Hub</a></p>
     </section>
   </main>
 
